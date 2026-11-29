@@ -1,7 +1,7 @@
 {
- "gegenereerd_op": "2026-11-28T14:15:01+00:00",
- "vandaag": "2026-11-28",
- "weekdag": 5,
+ "gegenereerd_op": "2026-11-29T01:30:30+00:00",
+ "vandaag": "2026-11-29",
+ "weekdag": 6,
  "dagthema": null,
  "kernlift_vandaag": null,
  "positie": {
@@ -12,29 +12,29 @@
   "deload": true,
   "startdatum": "2026-09-07"
  },
- "lichaamsgewicht": 74.78,
+ "lichaamsgewicht": 74.74,
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-11-28T14:14:46+00:00",
+  "opgehaald": "2026-11-29T01:30:15+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
-  "gewicht_7d_kg": 74.78,
-  "gewicht_vorige_7d_kg": 75.32,
-  "verandering_per_week_kg": -0.54,
-  "nog_af_tot_73_kg": 1.8,
-  "vet_pct_7d": 16.07,
-  "kcal_7d": 2147.71,
-  "eiwit_7d_g": 115.29,
-  "eiwit_per_kg": 1.54,
-  "dagen_met_voeding_7d": 7,
-  "dagen_met_gewicht_7d": 7,
-  "slaap_7d_uur": 9.08,
+  "gewicht_7d_kg": 74.74,
+  "gewicht_vorige_7d_kg": 75.3,
+  "verandering_per_week_kg": -0.56,
+  "nog_af_tot_73_kg": 1.7,
+  "vet_pct_7d": 16.05,
+  "kcal_7d": 2440.83,
+  "eiwit_7d_g": 132.83,
+  "eiwit_per_kg": 1.78,
+  "dagen_met_voeding_7d": 6,
+  "dagen_met_gewicht_7d": 6,
+  "slaap_7d_uur": 8.96,
   "kortste_nacht_7d_uur": 8.05,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2156.0,
-  "stappen_7d": 1870.71,
-  "energiebalans_7d_kcal": -8.29
+  "verbrand_7d_kcal": 2170.86,
+  "stappen_7d": 1919.14,
+  "energiebalans_7d_kcal": 266.5
  },
  "stand": {
   "dip": {
@@ -71,7 +71,7 @@
      "reps": 5,
      "rpe": 8.5,
      "type": "normal",
-     "e1rm": 55.3,
+     "e1rm": 55.2,
      "variant": null
     },
     {
@@ -107,7 +107,7 @@
      "reps": 5,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 55.1,
+     "e1rm": 55.0,
      "variant": null
     },
     {
@@ -116,7 +116,7 @@
      "reps": 5,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 55.1,
+     "e1rm": 55.0,
      "variant": null
     },
     {
@@ -125,7 +125,7 @@
      "reps": 5,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 55.1,
+     "e1rm": 55.0,
      "variant": null
     }
    ],
@@ -493,7 +493,7 @@
      "reps": 4,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 57.9,
+     "e1rm": 57.8,
      "variant": null
     },
     {
@@ -597,32 +597,36 @@
   }
  },
  "verslagweek": {
-  "week": 11,
-  "cyclusweek": 5,
+  "week": 12,
+  "cyclusweek": 6,
   "blok": 1,
   "voor_start": false,
-  "deload": false,
+  "deload": true,
   "startdatum": "2026-09-07",
-  "van": "2026-11-16",
-  "tot_en_met": "2026-11-22",
+  "van": "2026-11-23",
+  "tot_en_met": "2026-11-29",
   "sessies": [
    {
-    "datum": "2026-11-17",
-    "titel": "SL 1 · Di wk6 — Primaire Dip + Secundaire Pull-Up + Squat"
+    "datum": "2026-11-26",
+    "titel": "SL 1 · Di wk1 — Primaire Dip + Secundaire Pull-Up + Squat"
+   },
+   {
+    "datum": "2026-11-27",
+    "titel": "SL 2 · Do wk1 — Primaire Squat + Muscle Up"
    }
   ]
  },
  "laatste_training": "2026-11-27T14:53:16+00:00",
  "e1rm_methode": "Per set: RPE-tabel (RTS), RPE uit de notitie, anders uit het veld, anders de RPE die Kaj voorschreef (een leeg veld betekent: zoals voorgeschreven; bij een bereik telt de bovenkant), geldig van RPE 5 tot 10; bij dip, pull-up, chin-up en muscle-up over lichaamsgewicht plus extra gewicht. Per lift: gemiddelde van de beste set uit de twee beste sessies van de laatste 6 weken. Sets zonder RPE tellen alleen als er geen sets met RPE zijn. De chin-up is een eigen lift (stand.chinup): niet in het totaal, geen target; tot 19 november 2026 telde hij als pull-up.",
  "afgelopen_7_dagen": {
-  "sessies": 1,
+  "sessies": 2,
   "dipwerksets": 6,
   "dipdoel": 10,
   "pullupwerksets": 3,
   "pullupdoel": 7,
-  "kernsets": 10,
-  "kernsets_met_rpe": 10,
-  "kernsets_rpe_volgens_voorschrift": 0,
+  "kernsets": 19,
+  "kernsets_met_rpe": 16,
+  "kernsets_rpe_volgens_voorschrift": 7,
   "kernsets_tot_falen": 0
  },
  "totaal_nu": 243.0,
