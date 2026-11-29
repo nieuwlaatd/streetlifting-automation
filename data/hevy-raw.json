@@ -1,6 +1,13 @@
 {
  "lichaamsmetingen": [
   {
+   "id": 81160300,
+   "weight_kg": 75.25,
+   "fat_percent": 16.38,
+   "date": "2026-11-29",
+   "created_at": "2026-11-29T13:52:44.972Z"
+  },
+  {
    "id": 80849607,
    "weight_kg": 74.55000305175781,
    "fat_percent": 15.95,
@@ -62,13 +69,6 @@
    "fat_percent": 16.53,
    "date": "2026-11-18",
    "created_at": "2026-11-19T16:31:39.061Z"
-  },
-  {
-   "id": 79231329,
-   "weight_kg": 75.19999694824219,
-   "fat_percent": 16.34,
-   "date": "2026-11-17",
-   "created_at": "2026-11-17T13:53:38.580Z"
   }
  ],
  "workouts": [

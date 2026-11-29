@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-11-29T01:30:30+00:00",
+ "gegenereerd_op": "2026-11-29T14:17:31+00:00",
  "vandaag": "2026-11-29",
  "weekdag": 6,
  "dagthema": null,
@@ -12,24 +12,24 @@
   "deload": true,
   "startdatum": "2026-09-07"
  },
- "lichaamsgewicht": 74.74,
+ "lichaamsgewicht": 74.81,
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-11-29T01:30:15+00:00",
+  "opgehaald": "2026-11-29T14:17:16+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
-  "gewicht_7d_kg": 74.74,
+  "gewicht_7d_kg": 74.81,
   "gewicht_vorige_7d_kg": 75.3,
-  "verandering_per_week_kg": -0.56,
-  "nog_af_tot_73_kg": 1.7,
-  "vet_pct_7d": 16.05,
+  "verandering_per_week_kg": -0.49,
+  "nog_af_tot_73_kg": 1.8,
+  "vet_pct_7d": 16.1,
   "kcal_7d": 2440.83,
   "eiwit_7d_g": 132.83,
   "eiwit_per_kg": 1.78,
   "dagen_met_voeding_7d": 6,
-  "dagen_met_gewicht_7d": 6,
-  "slaap_7d_uur": 8.96,
+  "dagen_met_gewicht_7d": 7,
+  "slaap_7d_uur": 9.07,
   "kortste_nacht_7d_uur": 8.05,
   "nachten_onder_6u_7d": 0,
   "verbrand_7d_kcal": 2170.86,
@@ -71,7 +71,7 @@
      "reps": 5,
      "rpe": 8.5,
      "type": "normal",
-     "e1rm": 55.2,
+     "e1rm": 55.3,
      "variant": null
     },
     {
@@ -80,7 +80,7 @@
      "reps": 3,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 53.1,
+     "e1rm": 53.2,
      "variant": null
     },
     {
@@ -89,7 +89,7 @@
      "reps": 3,
      "rpe": 3.0,
      "type": "normal",
-     "e1rm": 53.1,
+     "e1rm": 53.2,
      "variant": null
     },
     {
@@ -98,7 +98,7 @@
      "reps": 3,
      "rpe": 4.0,
      "type": "normal",
-     "e1rm": 53.1,
+     "e1rm": 53.2,
      "variant": null
     },
     {
@@ -107,7 +107,7 @@
      "reps": 5,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 55.0,
+     "e1rm": 55.1,
      "variant": null
     },
     {
@@ -116,7 +116,7 @@
      "reps": 5,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 55.0,
+     "e1rm": 55.1,
      "variant": null
     },
     {
@@ -125,7 +125,7 @@
      "reps": 5,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 55.0,
+     "e1rm": 55.1,
      "variant": null
     }
    ],
@@ -222,7 +222,7 @@
      "reps": 6,
      "rpe": 7,
      "type": "normal",
-     "e1rm": 34.5,
+     "e1rm": 34.6,
      "variant": null
     }
    ],
@@ -493,7 +493,7 @@
      "reps": 4,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 57.8,
+     "e1rm": 57.9,
      "variant": null
     },
     {
@@ -556,7 +556,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-11-28",
+    "datum": "2026-11-29",
     "sets": 2,
     "reps": 5,
     "kg": 12.5
@@ -568,7 +568,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-11-28",
+    "datum": "2026-11-29",
     "sets": 2,
     "reps": 5,
     "kg": 15.0
@@ -580,7 +580,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-11-28",
+    "datum": "2026-11-29",
     "sets": 2,
     "reps": 5,
     "kg": 60.0
