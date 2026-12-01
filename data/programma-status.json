@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-12-01T09:31:14+00:00",
+ "gegenereerd_op": "2026-12-01T23:55:03+00:00",
  "vandaag": "2026-12-01",
  "weekdag": 1,
  "dagthema": null,
@@ -12,38 +12,38 @@
   "deload": false,
   "startdatum": "2026-09-07"
  },
- "lichaamsgewicht": 74.77,
+ "lichaamsgewicht": 74.66,
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-01T09:30:59+00:00",
+  "opgehaald": "2026-12-01T23:54:45+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
-  "gewicht_7d_kg": 74.77,
+  "gewicht_7d_kg": 74.66,
   "gewicht_vorige_7d_kg": 75.15,
-  "verandering_per_week_kg": -0.38,
-  "nog_af_tot_73_kg": 1.8,
-  "vet_pct_7d": 16.08,
-  "kcal_7d": 2472.67,
-  "eiwit_7d_g": 140.5,
-  "eiwit_per_kg": 1.88,
-  "dagen_met_voeding_7d": 6,
-  "dagen_met_gewicht_7d": 5,
+  "verandering_per_week_kg": -0.49,
+  "nog_af_tot_73_kg": 1.7,
+  "vet_pct_7d": 16.02,
+  "kcal_7d": 2419.0,
+  "eiwit_7d_g": 135.29,
+  "eiwit_per_kg": 1.81,
+  "dagen_met_voeding_7d": 7,
+  "dagen_met_gewicht_7d": 6,
   "slaap_7d_uur": 9.22,
   "kortste_nacht_7d_uur": 8.05,
   "nachten_onder_6u_7d": 0,
   "verbrand_7d_kcal": 2272.29,
   "stappen_7d": 2569.86,
-  "energiebalans_7d_kcal": 168.0
+  "energiebalans_7d_kcal": 146.71
  },
  "stand": {
   "dip": {
-   "e1rm": 63.3,
+   "e1rm": 63.2,
    "e1rm_onderbouwing": [
     {
      "datum": "2026-11-08",
      "set": "30 kg x 6 @ RPE 6",
-     "e1rm": 64.0
+     "e1rm": 63.9
     },
     {
      "datum": "2026-11-17",
@@ -53,64 +53,10 @@
    ],
    "bron": "hevy",
    "target_nu": 66.2,
-   "aantal_werksets_totaal": 138,
-   "laatste_sessie": "2026-11-29",
+   "aantal_werksets_totaal": 144,
+   "laatste_sessie": "2026-12-01",
    "laatste_sets": [
     {
-     "datum": "2026-11-26",
-     "gewicht": 25,
-     "reps": 3,
-     "rpe": 3.0,
-     "type": "normal",
-     "e1rm": 53.1,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-26",
-     "gewicht": 25,
-     "reps": 3,
-     "rpe": 4.0,
-     "type": "normal",
-     "e1rm": 53.1,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-26",
-     "gewicht": 20,
-     "reps": 5,
-     "rpe": 5.0,
-     "type": "normal",
-     "e1rm": 55.1,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-26",
-     "gewicht": 20,
-     "reps": 5,
-     "rpe": 5.0,
-     "type": "normal",
-     "e1rm": 55.1,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-26",
-     "gewicht": 20,
-     "reps": 5,
-     "rpe": 5.0,
-     "type": "normal",
-     "e1rm": 55.1,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-29",
-     "gewicht": 20,
-     "reps": 3,
-     "rpe": 5.0,
-     "type": "normal",
-     "e1rm": 46.7,
-     "variant": null
-    },
-    {
      "datum": "2026-11-29",
      "gewicht": 15,
      "reps": 6,
@@ -126,6 +72,60 @@
      "rpe": 5.0,
      "type": "normal",
      "e1rm": 47.4,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 30,
+     "reps": 3,
+     "rpe": 6,
+     "type": "normal",
+     "e1rm": 54.5,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 30,
+     "reps": 3,
+     "rpe": 6,
+     "type": "normal",
+     "e1rm": 54.5,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 30,
+     "reps": 3,
+     "rpe": 6,
+     "type": "normal",
+     "e1rm": 54.5,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 20,
+     "reps": 6,
+     "rpe": 5.0,
+     "type": "normal",
+     "e1rm": 54.2,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 20,
+     "reps": 5,
+     "rpe": 5.0,
+     "type": "normal",
+     "e1rm": 55.0,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 20,
+     "reps": 5,
+     "rpe": 5.0,
+     "type": "normal",
+     "e1rm": 55.0,
      "variant": null
     }
    ],
@@ -135,7 +135,7 @@
    }
   },
   "pullup": {
-   "e1rm": 70.1,
+   "e1rm": 70.0,
    "e1rm_onderbouwing": [
     {
      "datum": "2026-11-08",
@@ -145,7 +145,7 @@
     {
      "datum": "2026-11-01",
      "set": "35 kg x 5 @ RPE 6",
-     "e1rm": 69.7
+     "e1rm": 69.6
     }
    ],
    "bron": "hevy",
@@ -204,7 +204,7 @@
      "reps": 3,
      "rpe": 5.0,
      "type": "normal",
-     "e1rm": 59.6,
+     "e1rm": 59.5,
      "variant": null
     },
     {
@@ -247,79 +247,79 @@
    ],
    "bron": "hevy",
    "target_nu": 121.2,
-   "aantal_werksets_totaal": 137,
-   "laatste_sessie": "2026-11-29",
+   "aantal_werksets_totaal": 140,
+   "laatste_sessie": "2026-12-01",
    "laatste_sets": [
     {
      "datum": "2026-11-27",
      "gewicht": 65,
-     "reps": 4,
-     "rpe": null,
+     "reps": 7,
+     "rpe": 6,
      "type": "normal",
-     "e1rm": 73.7,
+     "e1rm": 86.7,
      "variant": null
     },
     {
      "datum": "2026-11-27",
-     "gewicht": 70,
-     "reps": 4,
-     "rpe": 3.0,
+     "gewicht": 65,
+     "reps": 7,
+     "rpe": 6,
      "type": "normal",
-     "e1rm": 90.9,
+     "e1rm": 86.7,
      "variant": null
     },
     {
-     "datum": "2026-11-27",
+     "datum": "2026-11-29",
+     "gewicht": 65,
+     "reps": 4,
+     "rpe": 5.0,
+     "type": "normal",
+     "e1rm": 84.4,
+     "variant": null
+    },
+    {
+     "datum": "2026-11-29",
+     "gewicht": 65,
+     "reps": 4,
+     "rpe": 5.0,
+     "type": "normal",
+     "e1rm": 84.4,
+     "variant": null
+    },
+    {
+     "datum": "2026-11-29",
+     "gewicht": 65,
+     "reps": 4,
+     "rpe": 5.0,
+     "type": "normal",
+     "e1rm": 84.4,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
      "gewicht": 75,
-     "reps": 4,
-     "rpe": 4.0,
-     "type": "normal",
-     "e1rm": 97.4,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-27",
-     "gewicht": 65,
-     "reps": 7,
+     "reps": 3,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 86.7,
+     "e1rm": 92.6,
      "variant": null
     },
     {
-     "datum": "2026-11-27",
+     "datum": "2026-12-01",
      "gewicht": 65,
-     "reps": 7,
+     "reps": 5,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 86.7,
+     "e1rm": 85.5,
      "variant": null
     },
     {
-     "datum": "2026-11-29",
+     "datum": "2026-12-01",
      "gewicht": 65,
-     "reps": 4,
-     "rpe": 5.0,
+     "reps": 5,
+     "rpe": 7,
      "type": "normal",
-     "e1rm": 84.4,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-29",
-     "gewicht": 65,
-     "reps": 4,
-     "rpe": 5.0,
-     "type": "normal",
-     "e1rm": 84.4,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-29",
-     "gewicht": 65,
-     "reps": 4,
-     "rpe": 5.0,
-     "type": "normal",
-     "e1rm": 84.4,
+     "e1rm": 82.3,
      "variant": null
     }
    ],
@@ -430,36 +430,9 @@
    ],
    "bron": "hevy",
    "target_nu": null,
-   "aantal_werksets_totaal": 36,
-   "laatste_sessie": "2026-11-26",
+   "aantal_werksets_totaal": 39,
+   "laatste_sessie": "2026-12-01",
    "laatste_sets": [
-    {
-     "datum": "2026-11-03",
-     "gewicht": 40,
-     "reps": 4,
-     "rpe": 7,
-     "type": "normal",
-     "e1rm": 66.9,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-03",
-     "gewicht": 45,
-     "reps": 4,
-     "rpe": 7.5,
-     "type": "normal",
-     "e1rm": 70.4,
-     "variant": null
-    },
-    {
-     "datum": "2026-11-17",
-     "gewicht": 40,
-     "reps": 4,
-     "rpe": 6,
-     "type": "normal",
-     "e1rm": 70.5,
-     "variant": null
-    },
     {
      "datum": "2026-11-17",
      "gewicht": 45,
@@ -493,7 +466,7 @@
      "reps": 4,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 57.9,
+     "e1rm": 57.8,
      "variant": null
     },
     {
@@ -503,6 +476,33 @@
      "rpe": 6,
      "type": "normal",
      "e1rm": 61.0,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 30,
+     "reps": 4,
+     "rpe": 6,
+     "type": "normal",
+     "e1rm": 57.8,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 32.5,
+     "reps": 4,
+     "rpe": 6,
+     "type": "normal",
+     "e1rm": 61.0,
+     "variant": null
+    },
+    {
+     "datum": "2026-12-01",
+     "gewicht": 35,
+     "reps": 4,
+     "rpe": 6,
+     "type": "normal",
+     "e1rm": 64.2,
      "variant": null
     }
    ],
@@ -522,7 +522,7 @@
    "correctiefactor": 1.0506,
    "kg_volgens_plan": 32.5,
    "afwijking_kg": 2.5,
-   "bijgesteld_omdat": null,
+   "bijgesteld_omdat": "binnen het plafond, beste set rekent uit op e1RM 54.5",
    "sessie_gemist": false
   },
   "pullup": {
@@ -546,17 +546,17 @@
    "correctiefactor": 0.95,
    "kg_volgens_plan": 85.0,
    "afwijking_kg": -5.0,
-   "bijgesteld_omdat": null,
+   "bijgesteld_omdat": "binnen het plafond, beste set rekent uit op e1RM 92.6",
    "sessie_gemist": false
   }
  },
  "terugkoppeling": {
   "dip": {
    "factor": 1.0506,
-   "oordeel_vorige_sessie": null,
-   "reden": null,
+   "oordeel_vorige_sessie": "goed",
+   "reden": "binnen het plafond, beste set rekent uit op e1RM 54.5",
    "vorig_voorschrift": {
-    "datum": "2026-11-30",
+    "datum": "2026-12-01",
     "sets": 5,
     "reps": 3,
     "kg": 35.0
@@ -568,7 +568,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-11-30",
+    "datum": "2026-12-01",
     "sets": 5,
     "reps": 3,
     "kg": 37.5
@@ -577,10 +577,10 @@
   },
   "squat": {
    "factor": 0.95,
-   "oordeel_vorige_sessie": null,
-   "reden": null,
+   "oordeel_vorige_sessie": "goed",
+   "reden": "binnen het plafond, beste set rekent uit op e1RM 92.6",
    "vorig_voorschrift": {
-    "datum": "2026-11-30",
+    "datum": "2026-12-01",
     "sets": 5,
     "reps": 3,
     "kg": 80.0
@@ -620,7 +620,7 @@
    }
   ]
  },
- "laatste_training": "2026-11-29T13:52:56+00:00",
+ "laatste_training": "2026-12-01T13:55:57+00:00",
  "e1rm_methode": "Per set: RPE-tabel (RTS), RPE uit de notitie, anders uit het veld, anders de RPE die Kaj voorschreef (een leeg veld betekent: zoals voorgeschreven; bij een bereik telt de bovenkant), geldig van RPE 5 tot 10; bij dip, pull-up, chin-up en muscle-up over lichaamsgewicht plus extra gewicht. Per lift: gemiddelde van de beste set uit de twee beste sessies van de laatste 6 weken. Sets zonder RPE tellen alleen als er geen sets met RPE zijn. De chin-up is een eigen lift (stand.chinup): niet in het totaal, geen target; tot 19 november 2026 telde hij als pull-up.",
  "afgelopen_7_dagen": {
   "sessies": 3,
@@ -633,6 +633,6 @@
   "kernsets_rpe_volgens_voorschrift": 14,
   "kernsets_tot_falen": 0
  },
- "totaal_nu": 243.0,
+ "totaal_nu": 242.8,
  "totaal_doel": 367
 }
