@@ -354,14 +354,6 @@
   "log": [
    {
     "datum": "2026-10-10",
-    "oordeel": "goed",
-    "reden": "binnen het plafond, beste set rekent uit op e1RM 88.6",
-    "nieuwe_factor": 1.0,
-    "kg": 85.0,
-    "kg_volgens_plan": 85.0
-   },
-   {
-    "datum": "2026-10-10",
     "oordeel": "te_zwaar",
     "reden": "RPE 9.5 gelogd, boven het plafond",
     "nieuwe_factor": 0.95,
@@ -511,9 +503,17 @@
     "nieuwe_factor": 0.95,
     "kg": 80.0,
     "kg_volgens_plan": 85.0
+   },
+   {
+    "datum": "2026-12-03",
+    "oordeel": "goed",
+    "reden": "binnen het plafond, beste set rekent uit op e1RM 98.8",
+    "nieuwe_factor": 0.95,
+    "kg": 80.0,
+    "kg_volgens_plan": 85.0
    }
   ],
-  "laatste_beoordeelde_sessie": "2026-12-01"
+  "laatste_beoordeelde_sessie": "2026-12-03"
  },
  "versie": 2
 }

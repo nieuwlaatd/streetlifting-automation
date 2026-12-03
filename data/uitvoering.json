@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03T05:04:53+00:00",
+ "bijgewerkt": "2026-12-03T20:40:50+00:00",
  "dagen": {
   "2026-09-24 donderdag": {
    "plan_datum": "2026-09-24",
@@ -4407,6 +4407,108 @@
      ],
      "rpe": "9.5-10",
      "afwijking": "vervangen door Skullcrusher (Barbell)"
+    }
+   ],
+   "extra": [],
+   "dagnotitie": ""
+  },
+  "2026-12-03 donderdag": {
+   "plan_datum": "2026-12-03",
+   "dag": "donderdag",
+   "week": 2,
+   "thema": "Primaire Squat + Muscle Up",
+   "sessie_datum": "2026-12-03",
+   "sessie_titel": "SL 2 · Do wk2 — Primaire Squat + Muscle Up",
+   "gekoppeld_op": "titel",
+   "oefeningen": [
+    {
+     "rij": 22,
+     "plan": "Competition Squat",
+     "voorschrift": "3x4 70->75->80 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Squat (Barbell)",
+     "sets": [
+      "70x4 @6",
+      "75x4 @6",
+      "80x4 @7"
+     ],
+     "rpe": "6-7",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 23,
+     "plan": "Competition Squat",
+     "voorschrift": "2x7 RPE 6 62,5-65 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Squat (Barbell)",
+     "sets": [
+      "65x7 @7",
+      "65x7 @7.5"
+     ],
+     "rpe": "7-7.5",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 24,
+     "plan": "Band Assisted Weighted Muscle-Up",
+     "voorschrift": "4x4 RPE 6",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Band Assisted Muscle-Up",
+     "sets": [
+      "25x4 @6",
+      "25x4 @6",
+      "25x4 @6",
+      "BWx3 @9.5"
+     ],
+     "rpe": "6-9.5",
+     "afwijking": "reps 3-4 i.p.v. 4"
+    },
+    {
+     "rij": 25,
+     "plan": "Leg Extension",
+     "voorschrift": "3x8-15",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Leg Extension (Machine)",
+     "sets": [
+      "37.5x20 @9.5",
+      "32.5x20 @9",
+      "62.5x12 @10"
+     ],
+     "rpe": "9-10",
+     "afwijking": "reps 12-20 i.p.v. 8-15"
+    },
+    {
+     "rij": 26,
+     "plan": "Cable row",
+     "voorschrift": "2x6-12",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Seated Cable Row - Bar Grip",
+     "sets": [
+      "80x8 @9",
+      "80x7 @9.5"
+     ],
+     "rpe": "9-9.5",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 27,
+     "plan": "Spider Curl",
+     "voorschrift": "3x6-12",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Spider Curl (Dumbbell)",
+     "sets": [
+      "40x12 @9.5",
+      "40x10 @9.5",
+      "40x8 @9.5"
+     ],
+     "rpe": "9.5",
+     "afwijking": "volgens plan"
     }
    ],
    "extra": [],
