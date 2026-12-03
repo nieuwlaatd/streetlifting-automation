@@ -2,26 +2,26 @@
  "status": "ok",
  "fouten_aanvulling": [],
  "rechten_ontbreken": [],
- "opgehaald": "2026-12-02T16:21:06+00:00",
+ "opgehaald": "2026-12-03T05:04:32+00:00",
  "bron": "Google Health API",
  "streefgewicht_kg": 73,
  "samenvatting": {
-  "gewicht_7d_kg": 74.68,
-  "gewicht_vorige_7d_kg": 74.99,
-  "verandering_per_week_kg": -0.31,
+  "gewicht_7d_kg": 74.74,
+  "gewicht_vorige_7d_kg": 74.91,
+  "verandering_per_week_kg": -0.17,
   "nog_af_tot_73_kg": 1.7,
-  "vet_pct_7d": 16.04,
-  "kcal_7d": 2370.43,
-  "eiwit_7d_g": 127.57,
-  "eiwit_per_kg": 1.71,
-  "dagen_met_voeding_7d": 7,
-  "dagen_met_gewicht_7d": 5,
-  "slaap_7d_uur": 9.15,
-  "kortste_nacht_7d_uur": 8.05,
+  "vet_pct_7d": 16.07,
+  "kcal_7d": 2480.67,
+  "eiwit_7d_g": 135.33,
+  "eiwit_per_kg": 1.81,
+  "dagen_met_voeding_7d": 6,
+  "dagen_met_gewicht_7d": 4,
+  "slaap_7d_uur": 9.34,
+  "kortste_nacht_7d_uur": 8.62,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2371.43,
-  "stappen_7d": 2981.71,
-  "energiebalans_7d_kcal": -1.0
+  "verbrand_7d_kcal": 2369.57,
+  "stappen_7d": 2996.0,
+  "energiebalans_7d_kcal": 60.5
  },
  "_veldnamen": {
   "weight": {
@@ -844,16 +844,16 @@
   },
   {
    "datum": "2026-10-21",
-   "gewicht_kg": 76.9,
-   "vet_pct": 17.4,
+   "gewicht_kg": null,
+   "vet_pct": null,
    "kcal": 2575,
    "eiwit_g": 192,
    "koolhydraten_g": 297,
    "vet_g": 65,
    "voedingslogs": 1,
    "slaap_uur": 8.68,
-   "verbrand_kcal": 2407,
-   "stappen": 4622
+   "verbrand_kcal": null,
+   "stappen": null
   },
   {
    "datum": "2026-10-22",
@@ -1379,10 +1379,10 @@
    "datum": "2026-12-01",
    "gewicht_kg": 74.1,
    "vet_pct": 15.7,
-   "kcal": 1754,
-   "eiwit_g": 78,
-   "koolhydraten_g": 228,
-   "vet_g": 58,
+   "kcal": 2550,
+   "eiwit_g": 141,
+   "koolhydraten_g": 331,
+   "vet_g": 71,
    "voedingslogs": 1,
    "slaap_uur": 9.05,
    "verbrand_kcal": 2800,
@@ -1398,8 +1398,8 @@
    "vet_g": null,
    "voedingslogs": 0,
    "slaap_uur": 8.62,
-   "verbrand_kcal": null,
-   "stappen": null
+   "verbrand_kcal": 2066,
+   "stappen": 1328
   }
  ]
 }
