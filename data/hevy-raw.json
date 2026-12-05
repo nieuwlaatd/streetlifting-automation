@@ -1,6 +1,13 @@
 {
  "lichaamsmetingen": [
   {
+   "id": 82070679,
+   "weight_kg": 75,
+   "fat_percent": 16.22,
+   "date": "2026-12-04",
+   "created_at": "2026-12-04T15:19:39.658Z"
+  },
+  {
    "id": 81910739,
    "weight_kg": 74.55000305175781,
    "fat_percent": 15.95,
@@ -20,6 +27,12 @@
    "fat_percent": 16.38,
    "date": "2026-11-29",
    "created_at": "2026-11-29T13:52:44.972Z"
+  },
+  {
+   "id": 82083465,
+   "fat_percent": 16.25,
+   "date": "2026-11-28",
+   "created_at": "2026-12-04T17:02:35.699Z"
   },
   {
    "id": 80849607,
@@ -55,23 +68,216 @@
    "fat_percent": 16.32,
    "date": "2026-11-23",
    "created_at": "2026-11-26T14:53:21.168Z"
-  },
-  {
-   "id": 80718694,
-   "weight_kg": 75,
-   "fat_percent": 16.22,
-   "date": "2026-11-22",
-   "created_at": "2026-11-26T14:53:21.168Z"
-  },
-  {
-   "id": 80718696,
-   "weight_kg": 75.0999984741211,
-   "fat_percent": 16.28,
-   "date": "2026-11-21",
-   "created_at": "2026-11-26T14:53:21.168Z"
   }
  ],
  "workouts": [
+  {
+   "id": "5f75e7ab-4dee-484b-9d40-de01c5e5f6cc",
+   "title": "SL 3 · Vr wk2 — Tertiaire Dip + Pull-Up",
+   "routine_id": "0c61bdb9-9ed4-4053-a8bd-02b8f4007bd1",
+   "description": "",
+   "start_time": "2026-12-04T15:48:49+00:00",
+   "end_time": "2026-12-04T16:49:55+00:00",
+   "updated_at": "2026-12-04T21:45:15.121Z",
+   "created_at": "2026-12-04T16:49:58.752Z",
+   "media": [],
+   "exercises": [
+    {
+     "index": 0,
+     "title": "Pull Up (Weighted)",
+     "notes": null,
+     "exercise_template_id": "729237D1",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 20,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 0,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": 0,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 1,
+     "title": "Chest Dip (Weighted)",
+     "notes": null,
+     "exercise_template_id": "29472BE1",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 25,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 25,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "title": "Bench Press (Barbell)",
+     "notes": null,
+     "exercise_template_id": "79D0BB3A",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 6,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 6,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "title": "Butterfly (Pec Deck)",
+     "notes": null,
+     "exercise_template_id": "9DCE2D64",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 7,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 7,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "title": "Ab Wheel",
+     "notes": null,
+     "exercise_template_id": "99D5F10E",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": null,
+       "reps": 20,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": null,
+       "reps": 16,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": null,
+       "reps": 16,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "title": "Back Extension (Weighted Hyperextension)",
+     "notes": null,
+     "exercise_template_id": "091737FA",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 20,
+       "reps": 10,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 20,
+       "reps": 9,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "40e54f3b-49c4-43ac-8fb6-46c3b7f26e77",
    "title": "SL 2 · Do wk2 — Primaire Squat + Muscle Up",
