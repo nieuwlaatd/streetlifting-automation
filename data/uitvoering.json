@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06T14:27:29+00:00",
+ "bijgewerkt": "2026-12-06T19:51:18+00:00",
  "dagen": {
   "2026-09-24 donderdag": {
    "plan_datum": "2026-09-24",
@@ -4609,6 +4609,174 @@
    "extra": [
     "Back Extension (Weighted Hyperextension): 20x10, 20x9"
    ],
+   "dagnotitie": ""
+  },
+  "2026-12-07 zondag": {
+   "plan_datum": "2026-12-07",
+   "dag": "zondag",
+   "week": 2,
+   "thema": "Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat",
+   "sessie_datum": "2026-12-06",
+   "sessie_titel": "SL 4 · Zo wk2 — Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat",
+   "gekoppeld_op": "titel",
+   "oefeningen": [
+    {
+     "rij": 40,
+     "plan": "Competition Pull-Up",
+     "voorschrift": "3x5 RPE 6 25-30 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Pull Up (Weighted)",
+     "sets": [
+      "30x5 @6",
+      "30x5 @6",
+      "30x5 @6"
+     ],
+     "rpe": "6",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 41,
+     "plan": "Competition Pull-Up",
+     "voorschrift": "1x3 RPE 6 30-35 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Pull Up (Weighted)",
+     "sets": [
+      "40x3 @6"
+     ],
+     "rpe": "6",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 42,
+     "plan": "Diagonal Weighted Pull-up",
+     "voorschrift": "2x6 RPE 6",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Pull Up (Weighted)",
+     "sets": [
+      "10x6 @6",
+      "10x6 @6"
+     ],
+     "rpe": "6",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 43,
+     "plan": "3-1-0 Tempo Dip",
+     "voorschrift": "1x3 RPE 6 20-25 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Chest Dip (Weighted)",
+     "sets": [
+      "25x3 @6"
+     ],
+     "rpe": "6",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 44,
+     "plan": "Competition Dip",
+     "voorschrift": "2x6 RPE 5 10-15 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Chest Dip (Weighted)",
+     "sets": [
+      "15x6 @5",
+      "15x6 @5"
+     ],
+     "rpe": "5",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 45,
+     "plan": "2s Paused Squat",
+     "voorschrift": "3x4 RPE 5 60-65 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Pause Squat (Barbell)",
+     "sets": [
+      "60x4 @5",
+      "60x4 @5",
+      "60x4 @5"
+     ],
+     "rpe": "5",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 46,
+     "plan": "Leg Curl",
+     "voorschrift": "2x8-15",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Lying Leg Curl (Machine)",
+     "sets": [
+      "45x8 @9.5",
+      "35x10 @9.5"
+     ],
+     "rpe": "9.5",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 47,
+     "plan": "Bar Cable Pullover",
+     "voorschrift": "3x4-8",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Straight Arm Lat Pulldown (Cable)",
+     "sets": [
+      "35x6 @9.5",
+      "30x6 @9",
+      "30x6 @9.5"
+     ],
+     "rpe": "9-9.5",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 48,
+     "plan": "Wide Grip Row",
+     "voorschrift": "2x6-12",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Seated Cable Row - Bar Wide Grip",
+     "sets": [
+      "70x7 @7",
+      "60x7 @7"
+     ],
+     "rpe": "7",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 49,
+     "plan": "Tricep Extension",
+     "voorschrift": "2x8-15",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Triceps Rope Pushdown",
+     "sets": [
+      "30x8 @9.5",
+      "25x8 @10"
+     ],
+     "rpe": "9.5-10",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 50,
+     "plan": "Side Plank Leg Raised",
+     "voorschrift": "2x30 sec",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Side Plank",
+     "sets": [
+      "33s",
+      "32s"
+     ],
+     "rpe": "",
+     "afwijking": "volgens plan"
+    }
+   ],
+   "extra": [],
    "dagnotitie": ""
   }
  }
