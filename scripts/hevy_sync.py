@@ -185,6 +185,45 @@ def e1rm(set_, bw, gebonden, rpe=None):
     return round(schatting, 1)
 
 
+# Vanaf deze datum zet Dylan bij "Band Assisted Muscle-Up" in het gewichtsveld
+# hoeveel de band meegeeft. Daarvoor stond daar altijd 0, ook met band: op
+# 19 september was 0 kg x 8 @ RPE 8,5 een set met band, geen +21 kg.
+BANDHULP_GELOGD_VANAF = "2026-10-15"
+
+
+def muscleup_telt(titel, set_, datum):
+    """Is deze muscle-up-set een echte lift, of oefenen?
+
+    Het eigen template "Band Assisted Muscle-Up" heeft een gewichtsveld waarin
+    Dylan noteert hoeveel de band meegeeft (zware band 50, lichte 25). Een set
+    op 0 kg is dus een muscle-up zonder band: die telt voor het maximum, net als
+    een gewone muscle-up met gelogd (extra) gewicht. Tot 6 december 2026 gold de
+    hele bandoefening als oefenen, waardoor 3 muscle-ups zonder band @ RPE 9,5
+    op 3 december geen schatting gaven. Een set zonder gewicht blijft een
+    poging: op 4 september leverden twee pogingen waarbij Dylan "meteen viel"
+    anders +14,6 kg op.
+    """
+    kg = set_.get("weight_kg")
+    if kg is None:
+        return False
+    if "assisted" in (titel or "").lower():
+        return float(kg) == 0 and datum >= BANDHULP_GELOGD_VANAF
+    return True
+
+
+def muscleup_rpe(set_, rpe):
+    """De RPE waarmee een muscle-up zonder hulp meetelt.
+
+    Kaj schrijft de RPE voor bij de sets met band. Een losse rep zonder band
+    erachteraan ("laatste rep was zonder band") is daar geen deel van, dus het
+    voorschrift geldt er niet voor: 0 kg x 1 op het voorschrift RPE 5 gaf op
+    15 oktober +15 kg. Zonder eigen RPE telt zo'n set als set zonder RPE.
+    """
+    if set_.get("rpe_bron") == "voorschrift" and rpe == set_.get("rpe"):
+        return None
+    return rpe
+
+
 def robuuste_e1rm(waarden):
     """Gemiddelde van de twee beste SESSIES, niet van de beste sets.
 
@@ -354,9 +393,10 @@ def main():
                     # Een muscle-up met band, of zonder gelogd gewicht, is
                     # oefenen en geen lift. De sessie telt wel mee, anders lijkt
                     # het alsof er niet aan gewerkt wordt, maar er komt geen
-                    # geschat maximum uit. Op 4 september leverden twee
-                    # pogingen waarbij Dylan "meteen viel" anders +14,6 kg op.
-                    oefenen = lift == "muscleup" and (met_band or s.get("weight_kg") is None)
+                    # geschat maximum uit. Zie muscleup_telt().
+                    oefenen = lift == "muscleup" and not muscleup_telt(oef.get("title"), s, datum)
+                    if lift == "muscleup" and not oefenen:
+                        rpe = muscleup_rpe(s, rpe)
                     v = None if oefenen else e1rm(s, bw, gebonden, rpe)
                     if v is None and not oefenen:
                         continue
@@ -586,7 +626,13 @@ def main():
                          "beste set uit de twee beste sessies van de laatste 6 weken. "
                          "Sets zonder RPE tellen alleen als er geen sets met RPE zijn. "
                          "De chin-up is een eigen lift (stand.chinup): niet in het totaal, "
-                         "geen target; tot 19 november 2026 telde hij als pull-up."),
+                         "geen target; tot 19 november 2026 telde hij als pull-up. "
+                         "Muscle-up: alleen sets zonder hulp tellen, dus een gewone "
+                         "muscle-up met gelogd gewicht of een set van 'Band Assisted "
+                         "Muscle-Up' op 0 kg (geen band; het gewichtsveld is daar de "
+                         "hulp van de band, pas gelogd vanaf 15 oktober 2026). Sets met band "
+                         "zijn oefenen, zonder schatting. Kajs voorgeschreven RPE geldt niet "
+                         "voor een losse muscle-up zonder band na de bandsets."),
         "afgelopen_7_dagen": {
             "sessies": len(sessiedagen),
             "dipwerksets": dipsets, "dipdoel": 10,
