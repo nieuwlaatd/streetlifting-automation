@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-12-06T01:51:35+00:00",
+ "gegenereerd_op": "2026-12-06T14:27:24+00:00",
  "vandaag": "2026-12-06",
  "weekdag": 6,
  "dagthema": null,
@@ -12,24 +12,24 @@
   "deload": false,
   "startdatum": "2026-09-07"
  },
- "lichaamsgewicht": 74.75,
+ "lichaamsgewicht": 74.76,
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-06T01:51:17+00:00",
+  "opgehaald": "2026-12-06T14:27:06+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
-  "gewicht_7d_kg": 74.75,
+  "gewicht_7d_kg": 74.76,
   "gewicht_vorige_7d_kg": 74.81,
-  "verandering_per_week_kg": -0.06,
+  "verandering_per_week_kg": -0.05,
   "nog_af_tot_73_kg": 1.8,
-  "vet_pct_7d": 16.05,
+  "vet_pct_7d": 16.06,
   "kcal_7d": 2247.17,
   "eiwit_7d_g": 131.33,
   "eiwit_per_kg": 1.76,
   "dagen_met_voeding_7d": 6,
-  "dagen_met_gewicht_7d": 4,
-  "slaap_7d_uur": 8.89,
+  "dagen_met_gewicht_7d": 5,
+  "slaap_7d_uur": 8.99,
   "kortste_nacht_7d_uur": 8.62,
   "nachten_onder_6u_7d": 0,
   "verbrand_7d_kcal": 2444.71,
@@ -556,7 +556,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-05",
+    "datum": "2026-12-06",
     "sets": 5,
     "reps": 3,
     "kg": 35.0
@@ -568,7 +568,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-05",
+    "datum": "2026-12-06",
     "sets": 5,
     "reps": 3,
     "kg": 37.5
@@ -580,7 +580,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-05",
+    "datum": "2026-12-06",
     "sets": 5,
     "reps": 3,
     "kg": 80.0
