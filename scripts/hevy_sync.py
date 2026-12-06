@@ -212,16 +212,18 @@ def muscleup_telt(titel, set_, datum):
 
 
 def muscleup_rpe(set_, rpe):
-    """De RPE waarmee een muscle-up zonder hulp meetelt.
+    """De set en RPE waarmee een muscle-up zonder hulp meetelt.
 
     Kaj schrijft de RPE voor bij de sets met band. Een losse rep zonder band
     erachteraan ("laatste rep was zonder band") is daar geen deel van, dus het
     voorschrift geldt er niet voor: 0 kg x 1 op het voorschrift RPE 5 gaf op
-    15 oktober +15 kg. Zonder eigen RPE telt zo'n set als set zonder RPE.
+    15 oktober +15 kg. Zonder eigen RPE telt zo'n set als set zonder RPE. De
+    set komt terug zonder het ingevulde voorschrift, want e1rm() valt anders
+    alsnog terug op het RPE-veld.
     """
     if set_.get("rpe_bron") == "voorschrift" and rpe == set_.get("rpe"):
-        return None
-    return rpe
+        return dict(set_, rpe=None, rpe_bron=None), None
+    return set_, rpe
 
 
 def robuuste_e1rm(waarden):
@@ -396,7 +398,7 @@ def main():
                     # geschat maximum uit. Zie muscleup_telt().
                     oefenen = lift == "muscleup" and not muscleup_telt(oef.get("title"), s, datum)
                     if lift == "muscleup" and not oefenen:
-                        rpe = muscleup_rpe(s, rpe)
+                        s, rpe = muscleup_rpe(s, rpe)
                     v = None if oefenen else e1rm(s, bw, gebonden, rpe)
                     if v is None and not oefenen:
                         continue
