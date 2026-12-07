@@ -1,0 +1,3 @@
+# Een push van dit bestand start de workflow "Hevy synchroniseren" handmatig
+# (gh workflow run lukt niet vanaf de pc van Dylan).
+laatste: 2026-12-08 week 3 van Blok 1.2 uit de Sheet
