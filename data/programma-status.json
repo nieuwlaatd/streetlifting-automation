@@ -1,12 +1,12 @@
 {
- "gegenereerd_op": "2026-12-06T22:46:52+00:00",
- "vandaag": "2026-12-06",
- "weekdag": 6,
- "dagthema": null,
- "kernlift_vandaag": null,
+ "gegenereerd_op": "2026-12-07T02:00:22+00:00",
+ "vandaag": "2026-12-07",
+ "weekdag": 0,
+ "dagthema": "Dip zwaar",
+ "kernlift_vandaag": "dip",
  "positie": {
-  "week": 13,
-  "cyclusweek": 1,
+  "week": 14,
+  "cyclusweek": 2,
   "blok": 2,
   "voor_start": false,
   "deload": false,
@@ -16,25 +16,25 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-06T22:46:38+00:00",
+  "opgehaald": "2026-12-07T02:00:07+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 74.76,
-  "gewicht_vorige_7d_kg": 74.81,
-  "verandering_per_week_kg": -0.05,
+  "gewicht_vorige_7d_kg": 74.76,
+  "verandering_per_week_kg": 0.0,
   "nog_af_tot_73_kg": 1.8,
   "vet_pct_7d": 16.06,
-  "kcal_7d": 2295.71,
-  "eiwit_7d_g": 132.14,
-  "eiwit_per_kg": 1.77,
-  "dagen_met_voeding_7d": 7,
+  "kcal_7d": 2368.67,
+  "eiwit_7d_g": 134.5,
+  "eiwit_per_kg": 1.8,
+  "dagen_met_voeding_7d": 6,
   "dagen_met_gewicht_7d": 5,
   "slaap_7d_uur": 8.99,
   "kortste_nacht_7d_uur": 8.62,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2444.71,
-  "stappen_7d": 3285.0,
-  "energiebalans_7d_kcal": -149.0
+  "verbrand_7d_kcal": 2419.0,
+  "stappen_7d": 3030.71,
+  "energiebalans_7d_kcal": -42.5
  },
  "stand": {
   "dip": {
@@ -52,7 +52,7 @@
     }
    ],
    "bron": "hevy",
-   "target_nu": 66.2,
+   "target_nu": 67.5,
    "aantal_werksets_totaal": 149,
    "laatste_sessie": "2026-12-06",
    "laatste_sets": [
@@ -149,7 +149,7 @@
     }
    ],
    "bron": "hevy",
-   "target_nu": 65.4,
+   "target_nu": 65.8,
    "aantal_werksets_totaal": 124,
    "laatste_sessie": "2026-12-06",
    "laatste_sets": [
@@ -246,7 +246,7 @@
     }
    ],
    "bron": "hevy",
-   "target_nu": 121.2,
+   "target_nu": 122.5,
    "aantal_werksets_totaal": 148,
    "laatste_sessie": "2026-12-06",
    "laatste_sets": [
@@ -338,7 +338,7 @@
     }
    ],
    "bron": "hevy",
-   "target_nu": 0.8,
+   "target_nu": 1.7,
    "aantal_werksets_totaal": 41,
    "laatste_sessie": "2026-12-03",
    "laatste_sets": [
@@ -522,11 +522,11 @@
   "dip": {
    "sets": 5,
    "reps": 3,
-   "percentage": 78.0,
-   "kg": 35.0,
-   "rpe_plafond": 7,
+   "percentage": 80.0,
+   "kg": 37.5,
+   "rpe_plafond": 7.5,
    "correctiefactor": 1.0506,
-   "kg_volgens_plan": 32.5,
+   "kg_volgens_plan": 35.0,
    "afwijking_kg": 2.5,
    "bijgesteld_omdat": null,
    "sessie_gemist": false
@@ -534,11 +534,11 @@
   "pullup": {
    "sets": 5,
    "reps": 3,
-   "percentage": 78.0,
-   "kg": 37.5,
-   "rpe_plafond": 7,
+   "percentage": 80.0,
+   "kg": 40.0,
+   "rpe_plafond": 7.5,
    "correctiefactor": 0.95,
-   "kg_volgens_plan": 37.5,
+   "kg_volgens_plan": 40.0,
    "afwijking_kg": 0.0,
    "bijgesteld_omdat": null,
    "sessie_gemist": false
@@ -546,11 +546,11 @@
   "squat": {
    "sets": 5,
    "reps": 3,
-   "percentage": 78.0,
-   "kg": 80.0,
-   "rpe_plafond": 7,
+   "percentage": 80.0,
+   "kg": 82.5,
+   "rpe_plafond": 7.5,
    "correctiefactor": 0.95,
-   "kg_volgens_plan": 85.0,
+   "kg_volgens_plan": 87.5,
    "afwijking_kg": -5.0,
    "bijgesteld_omdat": null,
    "sessie_gemist": false
