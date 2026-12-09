@@ -1,9 +1,9 @@
 {
- "gegenereerd_op": "2026-12-08T16:46:03+00:00",
- "vandaag": "2026-12-08",
- "weekdag": 1,
- "dagthema": null,
- "kernlift_vandaag": null,
+ "gegenereerd_op": "2026-12-09T04:58:59+00:00",
+ "vandaag": "2026-12-09",
+ "weekdag": 2,
+ "dagthema": "Pull zwaar",
+ "kernlift_vandaag": "pullup",
  "positie": {
   "week": 14,
   "cyclusweek": 2,
@@ -16,25 +16,25 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-08T16:45:47+00:00",
+  "opgehaald": "2026-12-09T04:58:42+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 74.88,
-  "gewicht_vorige_7d_kg": 74.66,
-  "verandering_per_week_kg": 0.22,
+  "gewicht_vorige_7d_kg": 74.68,
+  "verandering_per_week_kg": 0.2,
   "nog_af_tot_73_kg": 1.9,
   "vet_pct_7d": 16.13,
-  "kcal_7d": 2306.29,
-  "eiwit_7d_g": 133.71,
-  "eiwit_per_kg": 1.79,
-  "dagen_met_voeding_7d": 7,
+  "kcal_7d": 2585.83,
+  "eiwit_7d_g": 153.67,
+  "eiwit_per_kg": 2.05,
+  "dagen_met_voeding_7d": 6,
   "dagen_met_gewicht_7d": 6,
-  "slaap_7d_uur": 8.91,
+  "slaap_7d_uur": 8.96,
   "kortste_nacht_7d_uur": 8.1,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2435.29,
-  "stappen_7d": 3040.14,
-  "energiebalans_7d_kcal": -129.0
+  "verbrand_7d_kcal": 2417.0,
+  "stappen_7d": 2873.43,
+  "energiebalans_7d_kcal": 211.33
  },
  "stand": {
   "dip": {
@@ -528,7 +528,7 @@
    "correctiefactor": 1.0506,
    "kg_volgens_plan": 35.0,
    "afwijking_kg": 2.5,
-   "bijgesteld_omdat": "binnen het plafond, beste set rekent uit op e1RM 63.9",
+   "bijgesteld_omdat": null,
    "sessie_gemist": false
   },
   "pullup": {
@@ -552,15 +552,15 @@
    "correctiefactor": 0.95,
    "kg_volgens_plan": 87.5,
    "afwijking_kg": -5.0,
-   "bijgesteld_omdat": "binnen het plafond, beste set rekent uit op e1RM 95.2",
+   "bijgesteld_omdat": null,
    "sessie_gemist": false
   }
  },
  "terugkoppeling": {
   "dip": {
    "factor": 1.0506,
-   "oordeel_vorige_sessie": "goed",
-   "reden": "binnen het plafond, beste set rekent uit op e1RM 63.9",
+   "oordeel_vorige_sessie": null,
+   "reden": null,
    "vorig_voorschrift": {
     "datum": "2026-12-08",
     "sets": 5,
@@ -583,8 +583,8 @@
   },
   "squat": {
    "factor": 0.95,
-   "oordeel_vorige_sessie": "goed",
-   "reden": "binnen het plafond, beste set rekent uit op e1RM 95.2",
+   "oordeel_vorige_sessie": null,
+   "reden": null,
    "vorig_voorschrift": {
     "datum": "2026-12-08",
     "sets": 5,
