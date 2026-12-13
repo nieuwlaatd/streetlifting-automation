@@ -1,7 +1,7 @@
 {
- "gegenereerd_op": "2026-12-12T20:46:20+00:00",
- "vandaag": "2026-12-12",
- "weekdag": 5,
+ "gegenereerd_op": "2026-12-13T08:50:44+00:00",
+ "vandaag": "2026-12-13",
+ "weekdag": 6,
  "dagthema": null,
  "kernlift_vandaag": null,
  "positie": {
@@ -12,29 +12,29 @@
   "deload": false,
   "startdatum": "2026-09-07"
  },
- "lichaamsgewicht": 74.91,
+ "lichaamsgewicht": 74.93,
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-12T20:46:04+00:00",
+  "opgehaald": "2026-12-13T08:50:26+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
-  "gewicht_7d_kg": 74.91,
-  "gewicht_vorige_7d_kg": 74.85,
-  "verandering_per_week_kg": 0.06,
+  "gewicht_7d_kg": 74.93,
+  "gewicht_vorige_7d_kg": 74.76,
+  "verandering_per_week_kg": 0.17,
   "nog_af_tot_73_kg": 1.9,
-  "vet_pct_7d": 16.17,
-  "kcal_7d": 2609.71,
-  "eiwit_7d_g": 163.86,
-  "eiwit_per_kg": 2.19,
-  "dagen_met_voeding_7d": 7,
-  "dagen_met_gewicht_7d": 6,
-  "slaap_7d_uur": 9.1,
-  "kortste_nacht_7d_uur": 7.72,
+  "vet_pct_7d": 16.18,
+  "kcal_7d": 2665.17,
+  "eiwit_7d_g": 172.0,
+  "eiwit_per_kg": 2.3,
+  "dagen_met_voeding_7d": 6,
+  "dagen_met_gewicht_7d": 5,
+  "slaap_7d_uur": 8.74,
+  "kortste_nacht_7d_uur": 7.03,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2447.14,
-  "stappen_7d": 2891.43,
-  "energiebalans_7d_kcal": 162.57
+  "verbrand_7d_kcal": 2474.29,
+  "stappen_7d": 2844.29,
+  "energiebalans_7d_kcal": 127.5
  },
  "stand": {
   "dip": {
@@ -135,12 +135,12 @@
    }
   },
   "pullup": {
-   "e1rm": 70.1,
+   "e1rm": 70.2,
    "e1rm_onderbouwing": [
     {
      "datum": "2026-11-08",
      "set": "40 kg x 5 @ RPE 7",
-     "e1rm": 70.5
+     "e1rm": 70.6
     },
     {
      "datum": "2026-11-01",
@@ -431,7 +431,7 @@
     {
      "datum": "2026-12-08",
      "set": "40 kg x 4 @ RPE 6",
-     "e1rm": 70.5
+     "e1rm": 70.6
     }
    ],
    "bron": "hevy",
@@ -508,7 +508,7 @@
      "reps": 4,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 70.5,
+     "e1rm": 70.6,
      "variant": null
     }
    ],
@@ -603,46 +603,42 @@
   }
  },
  "verslagweek": {
-  "week": 13,
-  "cyclusweek": 1,
+  "week": 14,
+  "cyclusweek": 2,
   "blok": 2,
   "voor_start": false,
   "deload": false,
   "startdatum": "2026-09-07",
-  "van": "2026-11-30",
-  "tot_en_met": "2026-12-06",
+  "van": "2026-12-07",
+  "tot_en_met": "2026-12-13",
   "sessies": [
    {
-    "datum": "2026-12-01",
-    "titel": "SL 1 · Di wk2 — Primaire Dip + Secundaire Pull-Up + Squat"
+    "datum": "2026-12-08",
+    "titel": "SL 1 · Di wk3 — Primaire Dip + Secundaire Pull-Up + Squat"
    },
    {
-    "datum": "2026-12-03",
-    "titel": "SL 2 · Do wk2 — Primaire Squat + Muscle Up"
+    "datum": "2026-12-10",
+    "titel": "SL 2 · Do wk3 — Primaire Squat + Muscle Up"
    },
    {
-    "datum": "2026-12-04",
-    "titel": "SL 3 · Vr wk2 — Tertiaire Dip + Pull-Up"
-   },
-   {
-    "datum": "2026-12-06",
-    "titel": "SL 4 · Zo wk2 — Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat"
+    "datum": "2026-12-11",
+    "titel": "SL 3 · Vr wk3 — Tertiaire Dip + Pull-Up"
    }
   ]
  },
  "laatste_training": "2026-12-11T13:21:58+00:00",
  "e1rm_methode": "Per set: RPE-tabel (RTS), RPE uit de notitie, anders uit het veld, anders de RPE die Kaj voorschreef (een leeg veld betekent: zoals voorgeschreven; bij een bereik telt de bovenkant), geldig van RPE 5 tot 10; bij dip, pull-up, chin-up en muscle-up over lichaamsgewicht plus extra gewicht. Per lift: gemiddelde van de beste set uit de twee beste sessies van de laatste 6 weken. Sets zonder RPE tellen alleen als er geen sets met RPE zijn. De chin-up is een eigen lift (stand.chinup): niet in het totaal, geen target; tot 19 november 2026 telde hij als pull-up. Muscle-up: alleen sets zonder hulp tellen, dus een gewone muscle-up met gelogd gewicht of een set van 'Band Assisted Muscle-Up' op 0 kg (geen band; het gewichtsveld is daar de hulp van de band, pas gelogd vanaf 15 oktober 2026). Sets met band zijn oefenen, zonder schatting. Kajs voorgeschreven RPE geldt niet voor een losse muscle-up zonder band na de bandsets.",
  "afgelopen_7_dagen": {
-  "sessies": 4,
-  "dipwerksets": 11,
+  "sessies": 3,
+  "dipwerksets": 8,
   "dipdoel": 10,
-  "pullupwerksets": 12,
+  "pullupwerksets": 6,
   "pullupdoel": 7,
-  "kernsets": 33,
-  "kernsets_met_rpe": 33,
-  "kernsets_rpe_volgens_voorschrift": 5,
+  "kernsets": 24,
+  "kernsets_met_rpe": 24,
+  "kernsets_rpe_volgens_voorschrift": 0,
   "kernsets_tot_falen": 0
  },
- "totaal_nu": 251.6,
+ "totaal_nu": 251.7,
  "totaal_doel": 367
 }
