@@ -1,3 +1,3 @@
 # Een push van dit bestand start de workflow "Hevy synchroniseren" handmatig
 # (gh workflow run lukt niet vanaf de pc van Dylan).
-laatste: 2026-12-13 SL 4 van zondag ontbrak in rapport en dashboard
+laatste: 2026-12-14 week 4 van blok 1.2 in Hevy zetten (Kaj vulde hem maandag in)
