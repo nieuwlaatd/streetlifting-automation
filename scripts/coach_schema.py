@@ -72,6 +72,25 @@ def lees_datum(label):
     return min(kandidaten, key=lambda d: abs((d - vandaag).days)) if kandidaten else None
 
 
+def naar_dagnaam(datum, weekdag):
+    """Schuift Kajs datum naar de dichtstbijzijnde dag met de goede dagnaam.
+
+    Kaj typt de datums met de hand en zit er soms een of meer dagen naast
+    (week 4 van blok 1.2: "donderdag" op woensdag 16 december, "zondag" op
+    zaterdag 19 december). De dagnaam klopt wel. hevy_routines schuift door
+    naar de volgende week zodra de laatste datum voorbij is, dus met een te
+    vroege zondag stond de volgende week al in Hevy voordat de zondagsessie
+    gedaan was. Binnen drie dagen heen of terug is er precies een dag met die
+    naam.
+    """
+    if datum is None:
+        return None
+    verschil = (weekdag - datum.weekday()) % 7
+    if verschil > 3:
+        verschil -= 7
+    return datum + dt.timedelta(days=verschil)
+
+
 def ontdatum(waarde):
     """Draait de datumconversie van Google Sheets terug naar een repbereik."""
     if isinstance(waarde, (dt.datetime, dt.date)):
@@ -150,13 +169,17 @@ def parse(bestand):
                 dag = a.split("|")[0].strip().lower()
                 if dag in DAGNAMEN:
                     label = a.split("|")[-1].strip() if "|" in a else ""
-                    datum = lees_datum(label)
+                    kaj = lees_datum(label)
+                    datum = naar_dagnaam(kaj, DAGNAMEN[dag])
                     huidig = {"dag": dag, "weekdag": DAGNAMEN[dag],
                               "datum_label": label,
                               "datum": datum.isoformat() if datum else None,
                               "thema": tekst(ws.cell(row=r, column=k + 4).value),
                               "tabblad": naam, "kolom": k, "week": week,
                               "kop_rij": r, "oefeningen": []}
+                    if kaj != datum:
+                        # Bewaard, zodat zichtbaar blijft wat Kaj schreef.
+                        huidig["datum_kaj"] = kaj.isoformat()
                     dagen.append(huidig)
                     continue
                 if huidig is None:
@@ -194,6 +217,9 @@ def main():
             bereik = f"rij {min(rijen)}-{max(rijen)}" if rijen else "leeg"
             print(f"   {d['dag']:10s} {d.get('datum') or '?':10s} "
                   f"{len(d['oefeningen'])} oefeningen ({bereik}) — {d['thema'][:40]}")
+            if d.get("datum_kaj"):
+                print(f"   LET OP: Kaj zette {d['dag']} op {d['datum_kaj']}; "
+                      f"gebruikt wordt {d['datum']}")
 
 
 if __name__ == "__main__":
