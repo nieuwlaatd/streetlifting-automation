@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-12-14T03:25:33+00:00",
+ "gegenereerd_op": "2026-12-14T06:26:09+00:00",
  "vandaag": "2026-12-14",
  "weekdag": 0,
  "dagthema": "Dip zwaar",
@@ -16,7 +16,7 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-14T03:25:13+00:00",
+  "opgehaald": "2026-12-14T06:25:55+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 74.96,
@@ -562,10 +562,10 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-13",
-    "sets": 5,
+    "datum": "2026-12-14",
+    "sets": 4,
     "reps": 3,
-    "kg": 37.5
+    "kg": 42.5
    },
    "gemist": false
   },
@@ -574,10 +574,10 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-13",
-    "sets": 5,
+    "datum": "2026-12-14",
+    "sets": 4,
     "reps": 3,
-    "kg": 40.0
+    "kg": 42.5
    },
    "gemist": false
   },
@@ -586,10 +586,10 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-13",
-    "sets": 5,
+    "datum": "2026-12-14",
+    "sets": 4,
     "reps": 3,
-    "kg": 82.5
+    "kg": 87.5
    },
    "gemist": false
   }
