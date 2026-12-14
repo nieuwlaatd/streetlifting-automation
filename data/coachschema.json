@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-14T19:33:49+00:00",
+ "opgehaald": "2026-12-14T19:37:31+00:00",
  "bron": "https://docs.google.com/spreadsheets/d/1QGxPFQB17u9zDPNXMl74pcVUERlX2g7RwZBRk-Trpfo/export?format=xlsx",
  "blokken": [
   {
@@ -3219,7 +3219,7 @@
      "dag": "vrijdag",
      "weekdag": 4,
      "datum_label": "November 07",
-     "datum": "2026-11-07",
+     "datum": "2026-11-06",
      "thema": "Tertiaire Dip + Pull-Up",
      "tabblad": "Blok 1.1",
      "kolom": 46,
@@ -3286,13 +3286,14 @@
        "kg": "",
        "opmerking": ""
       }
-     ]
+     ],
+     "datum_kaj": "2026-11-07"
     },
     {
      "dag": "zondag",
      "weekdag": 6,
      "datum_label": "November 09",
-     "datum": "2026-11-09",
+     "datum": "2026-11-08",
      "thema": "Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat",
      "tabblad": "Blok 1.1",
      "kolom": 46,
@@ -3409,7 +3410,8 @@
        "kg": "",
        "opmerking": ""
       }
-     ]
+     ],
+     "datum_kaj": "2026-11-09"
     }
    ]
   },
@@ -4735,7 +4737,7 @@
      "dag": "vrijdag",
      "weekdag": 4,
      "datum_label": "December 05",
-     "datum": "2026-12-05",
+     "datum": "2026-12-04",
      "thema": "Tertiaire Dip + Pull-Up",
      "tabblad": "Blok 1.2",
      "kolom": 16,
@@ -4802,13 +4804,14 @@
        "kg": "",
        "opmerking": ""
       }
-     ]
+     ],
+     "datum_kaj": "2026-12-05"
     },
     {
      "dag": "zondag",
      "weekdag": 6,
      "datum_label": "December 07",
-     "datum": "2026-12-07",
+     "datum": "2026-12-06",
      "thema": "Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat",
      "tabblad": "Blok 1.2",
      "kolom": 16,
@@ -4925,7 +4928,8 @@
        "kg": "",
        "opmerking": ""
       }
-     ]
+     ],
+     "datum_kaj": "2026-12-07"
     }
    ]
   },
@@ -5420,7 +5424,7 @@
      "dag": "donderdag",
      "weekdag": 3,
      "datum_label": "December 16",
-     "datum": "2026-12-16",
+     "datum": "2026-12-17",
      "thema": "Primaire Squat + Muscle Up",
      "tabblad": "Blok 1.2",
      "kolom": 46,
@@ -5487,13 +5491,14 @@
        "kg": "",
        "opmerking": ""
       }
-     ]
+     ],
+     "datum_kaj": "2026-12-16"
     },
     {
      "dag": "vrijdag",
      "weekdag": 4,
      "datum_label": "December 17",
-     "datum": "2026-12-17",
+     "datum": "2026-12-18",
      "thema": "Tertiaire Dip + Pull-Up",
      "tabblad": "Blok 1.2",
      "kolom": 46,
@@ -5560,13 +5565,14 @@
        "kg": "",
        "opmerking": ""
       }
-     ]
+     ],
+     "datum_kaj": "2026-12-17"
     },
     {
      "dag": "zondag",
      "weekdag": 6,
      "datum_label": "December 19",
-     "datum": "2026-12-19",
+     "datum": "2026-12-20",
      "thema": "Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat",
      "tabblad": "Blok 1.2",
      "kolom": 46,
@@ -5683,7 +5689,8 @@
        "kg": "",
        "opmerking": ""
       }
-     ]
+     ],
+     "datum_kaj": "2026-12-19"
     }
    ]
   }

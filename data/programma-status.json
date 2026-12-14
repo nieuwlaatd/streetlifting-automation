@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-12-14T19:33:47+00:00",
+ "gegenereerd_op": "2026-12-14T19:37:29+00:00",
  "vandaag": "2026-12-14",
  "weekdag": 0,
  "dagthema": "Dip zwaar",
@@ -16,7 +16,7 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-14T19:33:32+00:00",
+  "opgehaald": "2026-12-14T19:37:15+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 74.96,
@@ -32,9 +32,9 @@
   "slaap_7d_uur": 9.12,
   "kortste_nacht_7d_uur": 7.7,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2471.29,
+  "verbrand_7d_kcal": 2371.0,
   "stappen_7d": 2808.86,
-  "energiebalans_7d_kcal": -60.29
+  "energiebalans_7d_kcal": 40.0
  },
  "stand": {
   "dip": {

@@ -2,7 +2,7 @@
  "status": "ok",
  "fouten_aanvulling": [],
  "rechten_ontbreken": [],
- "opgehaald": "2026-12-14T19:33:32+00:00",
+ "opgehaald": "2026-12-14T19:37:15+00:00",
  "bron": "Google Health API",
  "streefgewicht_kg": 73,
  "samenvatting": {
@@ -19,9 +19,9 @@
   "slaap_7d_uur": 9.12,
   "kortste_nacht_7d_uur": 7.7,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2471.29,
+  "verbrand_7d_kcal": 2371.0,
   "stappen_7d": 2808.86,
-  "energiebalans_7d_kcal": -60.29
+  "energiebalans_7d_kcal": 40.0
  },
  "_veldnamen": {
   "weight": {
@@ -1385,7 +1385,7 @@
    "vet_g": 71,
    "voedingslogs": 1,
    "slaap_uur": 9.05,
-   "verbrand_kcal": 2868,
+   "verbrand_kcal": 2674,
    "stappen": 4285
   },
   {
@@ -1398,7 +1398,7 @@
    "vet_g": 84,
    "voedingslogs": 1,
    "slaap_uur": 8.62,
-   "verbrand_kcal": 2090,
+   "verbrand_kcal": 2049,
    "stappen": 1328
   },
   {
@@ -1411,7 +1411,7 @@
    "vet_g": 105,
    "voedingslogs": 1,
    "slaap_uur": 8.67,
-   "verbrand_kcal": 2964,
+   "verbrand_kcal": 3119,
    "stappen": 4453
   },
   {
@@ -1424,7 +1424,7 @@
    "vet_g": 32,
    "voedingslogs": 1,
    "slaap_uur": 8.78,
-   "verbrand_kcal": 2465,
+   "verbrand_kcal": 2527,
    "stappen": 4422
   },
   {
@@ -1437,7 +1437,7 @@
    "vet_g": 112,
    "voedingslogs": 1,
    "slaap_uur": 9.25,
-   "verbrand_kcal": 2164,
+   "verbrand_kcal": 2088,
    "stappen": 1542
   },
   {
@@ -1450,7 +1450,7 @@
    "vet_g": 158,
    "voedingslogs": 1,
    "slaap_uur": 9.57,
-   "verbrand_kcal": 2499,
+   "verbrand_kcal": 2413,
    "stappen": 3387
   },
   {
@@ -1463,7 +1463,7 @@
    "vet_g": 131,
    "voedingslogs": 1,
    "slaap_uur": 8.1,
-   "verbrand_kcal": 2247,
+   "verbrand_kcal": 2150,
    "stappen": 1864
   },
   {
@@ -1476,7 +1476,7 @@
    "vet_g": 88,
    "voedingslogs": 1,
    "slaap_uur": 9.37,
-   "verbrand_kcal": 2741,
+   "verbrand_kcal": 2489,
    "stappen": 3118
   },
   {
@@ -1489,7 +1489,7 @@
    "vet_g": 53,
    "voedingslogs": 1,
    "slaap_uur": 7.72,
-   "verbrand_kcal": 2537,
+   "verbrand_kcal": 2392,
    "stappen": 3371
   },
   {
@@ -1502,7 +1502,7 @@
    "vet_g": 129,
    "voedingslogs": 1,
    "slaap_uur": 8.85,
-   "verbrand_kcal": 2913,
+   "verbrand_kcal": 2802,
    "stappen": 3823
   },
   {
@@ -1515,7 +1515,7 @@
    "vet_g": 113,
    "voedingslogs": 1,
    "slaap_uur": 9.43,
-   "verbrand_kcal": 2289,
+   "verbrand_kcal": 2315,
    "stappen": 3135
   },
   {
@@ -1528,7 +1528,7 @@
    "vet_g": 64,
    "voedingslogs": 1,
    "slaap_uur": 10.67,
-   "verbrand_kcal": 2094,
+   "verbrand_kcal": 2036,
    "stappen": 1212
   },
   {
@@ -1541,7 +1541,7 @@
    "vet_g": 51,
    "voedingslogs": 1,
    "slaap_uur": 10.1,
-   "verbrand_kcal": 2478,
+   "verbrand_kcal": 2413,
    "stappen": 3139
   },
   {
