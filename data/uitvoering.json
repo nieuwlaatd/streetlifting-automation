@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18T11:22:06+00:00",
+ "bijgewerkt": "2026-12-18T23:50:09+00:00",
  "dagen": {
   "2026-09-24 donderdag": {
    "plan_datum": "2026-09-24",
@@ -5529,6 +5529,104 @@
    ],
    "extra": [],
    "dagnotitie": "2 sets geskipped ivm vermoeidheid en herstel"
+  },
+  "2026-12-18 vrijdag": {
+   "plan_datum": "2026-12-18",
+   "dag": "vrijdag",
+   "week": 4,
+   "thema": "Tertiaire Dip + Pull-Up",
+   "sessie_datum": "2026-12-18",
+   "sessie_titel": "SL 3 · Vr wk4 — Tertiaire Dip + Pull-Up",
+   "gekoppeld_op": "titel",
+   "oefeningen": [
+    {
+     "rij": 31,
+     "plan": "3s Tempo Pull-Up",
+     "voorschrift": "3x4 RPE 5,5-6 BW-5 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Pull Up (Weighted)",
+     "sets": [
+      "BWx4 @6",
+      "BWx4 @6",
+      "BWx4 @6"
+     ],
+     "rpe": "6",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 32,
+     "plan": "2s Paused Dip",
+     "voorschrift": "2x3 RPE 5,5-6 20-25 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Chest Dip (Weighted)",
+     "sets": [
+      "25x3 @6",
+      "25x3 @6"
+     ],
+     "rpe": "6",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 33,
+     "plan": "Close Grip Larsen Press",
+     "voorschrift": "2x6 RPE 5 55-60 kg",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Bench Press (Barbell)",
+     "sets": [
+      "60x7 @6",
+      "60x6 @6"
+     ],
+     "rpe": "6",
+     "afwijking": "reps 6-7 i.p.v. 6"
+    },
+    {
+     "rij": 34,
+     "plan": "Cable Fly",
+     "voorschrift": "2x8-15",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Chest Fly (Machine)",
+     "sets": [
+      "35x9 @9.5",
+      "25x8 @9.5"
+     ],
+     "rpe": "9.5",
+     "afwijking": "volgens plan"
+    },
+    {
+     "rij": 35,
+     "plan": "Cable Knee Tuck",
+     "voorschrift": "3x10-15",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Cable Knee Tuck",
+     "sets": [
+      "17.5x12 @8",
+      "17.5x12 @8.5"
+     ],
+     "rpe": "8-8.5",
+     "afwijking": "2 sets i.p.v. 3"
+    },
+    {
+     "rij": 36,
+     "plan": "Ab Roll Out",
+     "voorschrift": "3xx",
+     "notitie": "",
+     "status": "gedaan",
+     "uitgevoerd_als": "Ab Wheel",
+     "sets": [
+      "BWx20 @6",
+      "BWx12"
+     ],
+     "rpe": "6",
+     "afwijking": "2 sets i.p.v. 3"
+    }
+   ],
+   "extra": [],
+   "dagnotitie": ""
   }
  }
 }
