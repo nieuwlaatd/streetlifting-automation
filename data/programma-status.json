@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-12-19T15:31:27+00:00",
+ "gegenereerd_op": "2026-12-19T23:20:20+00:00",
  "vandaag": "2026-12-19",
  "weekdag": 5,
  "dagthema": null,
@@ -16,7 +16,7 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-19T15:31:12+00:00",
+  "opgehaald": "2026-12-19T23:20:03+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 75.12,
@@ -533,7 +533,7 @@
    "correctiefactor": 1.0506,
    "kg_volgens_plan": 42.5,
    "afwijking_kg": 2.5,
-   "bijgesteld_omdat": "binnen het plafond, beste set rekent uit op e1RM 54.7",
+   "bijgesteld_omdat": null,
    "sessie_gemist": false
   },
   "pullup": {
@@ -545,7 +545,7 @@
    "correctiefactor": 0.95,
    "kg_volgens_plan": 47.5,
    "afwijking_kg": -2.5,
-   "bijgesteld_omdat": "binnen het plafond, beste set rekent uit op e1RM 73.1",
+   "bijgesteld_omdat": null,
    "sessie_gemist": false
   },
   "squat": {
@@ -557,15 +557,15 @@
    "correctiefactor": 0.95,
    "kg_volgens_plan": 90.0,
    "afwijking_kg": -5.0,
-   "bijgesteld_omdat": "binnen het plafond, beste set rekent uit op e1RM 75.9",
+   "bijgesteld_omdat": null,
    "sessie_gemist": false
   }
  },
  "terugkoppeling": {
   "dip": {
    "factor": 1.0506,
-   "oordeel_vorige_sessie": "goed",
-   "reden": "binnen het plafond, beste set rekent uit op e1RM 54.7",
+   "oordeel_vorige_sessie": null,
+   "reden": null,
    "vorig_voorschrift": {
     "datum": "2026-12-19",
     "sets": 4,
@@ -576,20 +576,20 @@
   },
   "pullup": {
    "factor": 0.95,
-   "oordeel_vorige_sessie": "goed",
-   "reden": "binnen het plafond, beste set rekent uit op e1RM 73.1",
+   "oordeel_vorige_sessie": null,
+   "reden": null,
    "vorig_voorschrift": {
     "datum": "2026-12-19",
     "sets": 4,
     "reps": 3,
-    "kg": 42.5
+    "kg": 45.0
    },
    "gemist": false
   },
   "squat": {
    "factor": 0.95,
-   "oordeel_vorige_sessie": "goed",
-   "reden": "binnen het plafond, beste set rekent uit op e1RM 75.9",
+   "oordeel_vorige_sessie": null,
+   "reden": null,
    "vorig_voorschrift": {
     "datum": "2026-12-19",
     "sets": 4,
