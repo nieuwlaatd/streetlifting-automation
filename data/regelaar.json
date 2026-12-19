@@ -2,7 +2,7 @@
  "dip": {
   "factor": 1.0506,
   "laatste_voorschrift": {
-   "datum": "2026-12-18",
+   "datum": "2026-12-19",
    "sets": 4,
    "reps": 3,
    "kg": 45.0
@@ -174,7 +174,7 @@
  "pullup": {
   "factor": 0.95,
   "laatste_voorschrift": {
-   "datum": "2026-12-18",
+   "datum": "2026-12-19",
    "sets": 4,
    "reps": 3,
    "kg": 42.5
@@ -346,7 +346,7 @@
  "squat": {
   "factor": 0.95,
   "laatste_voorschrift": {
-   "datum": "2026-12-18",
+   "datum": "2026-12-19",
    "sets": 4,
    "reps": 3,
    "kg": 85.0
