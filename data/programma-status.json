@@ -1,7 +1,7 @@
 {
- "gegenereerd_op": "2026-12-19T23:20:20+00:00",
- "vandaag": "2026-12-19",
- "weekdag": 5,
+ "gegenereerd_op": "2026-12-20T10:52:39+00:00",
+ "vandaag": "2026-12-20",
+ "weekdag": 6,
  "dagthema": null,
  "kernlift_vandaag": null,
  "positie": {
@@ -16,25 +16,25 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-19T23:20:03+00:00",
+  "opgehaald": "2026-12-20T10:52:22+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 75.12,
-  "gewicht_vorige_7d_kg": 74.91,
-  "verandering_per_week_kg": 0.21,
+  "gewicht_vorige_7d_kg": 74.93,
+  "verandering_per_week_kg": 0.19,
   "nog_af_tot_73_kg": 2.1,
   "vet_pct_7d": 16.27,
-  "kcal_7d": 2288.14,
-  "eiwit_7d_g": 166.43,
-  "eiwit_per_kg": 2.22,
-  "dagen_met_voeding_7d": 7,
+  "kcal_7d": 2481.83,
+  "eiwit_7d_g": 180.83,
+  "eiwit_per_kg": 2.41,
+  "dagen_met_voeding_7d": 6,
   "dagen_met_gewicht_7d": 4,
-  "slaap_7d_uur": 8.82,
+  "slaap_7d_uur": 8.58,
   "kortste_nacht_7d_uur": 7.7,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2418.14,
-  "stappen_7d": 3199.86,
-  "energiebalans_7d_kcal": -130.0
+  "verbrand_7d_kcal": 2467.86,
+  "stappen_7d": 3555.43,
+  "energiebalans_7d_kcal": 0.0
  },
  "stand": {
   "dip": {
@@ -608,30 +608,30 @@
   }
  },
  "verslagweek": {
-  "week": 14,
-  "cyclusweek": 2,
+  "week": 15,
+  "cyclusweek": 3,
   "blok": 2,
   "voor_start": false,
   "deload": false,
   "startdatum": "2026-09-07",
-  "van": "2026-12-07",
-  "tot_en_met": "2026-12-13",
+  "van": "2026-12-14",
+  "tot_en_met": "2026-12-20",
   "sessies": [
    {
-    "datum": "2026-12-08",
-    "titel": "SL 1 · Di wk3 — Primaire Dip + Secundaire Pull-Up + Squat"
+    "datum": "2026-12-15",
+    "titel": "SL 1 · Di wk4 — Primaire Dip + Secundaire Pull-Up + Squat"
    },
    {
-    "datum": "2026-12-10",
-    "titel": "SL 2 · Do wk3 — Primaire Squat + Muscle Up"
+    "datum": "2026-12-17",
+    "titel": "SL 2 · Do wk4 — Primaire Squat + Muscle Up"
    },
    {
-    "datum": "2026-12-11",
-    "titel": "SL 3 · Vr wk3 — Tertiaire Dip + Pull-Up"
+    "datum": "2026-12-18",
+    "titel": "SL 3 · Vr wk4 — Tertiaire Dip + Pull-Up"
    },
    {
-    "datum": "2026-12-13",
-    "titel": "SL 4 · Zo wk3 — Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat"
+    "datum": "2026-12-19",
+    "titel": "SL 4 · Zo wk4 — Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat"
    }
   ]
  },
@@ -641,10 +641,10 @@
   "sessies": 4,
   "dipwerksets": 11,
   "dipdoel": 10,
-  "pullupwerksets": 12,
+  "pullupwerksets": 10,
   "pullupdoel": 7,
-  "kernsets": 33,
-  "kernsets_met_rpe": 33,
+  "kernsets": 31,
+  "kernsets_met_rpe": 31,
   "kernsets_rpe_volgens_voorschrift": 0,
   "kernsets_tot_falen": 0
  },
