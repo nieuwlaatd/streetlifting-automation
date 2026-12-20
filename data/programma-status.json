@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-12-20T16:57:50+00:00",
+ "gegenereerd_op": "2026-12-20T20:04:32+00:00",
  "vandaag": "2026-12-20",
  "weekdag": 6,
  "dagthema": null,
@@ -16,7 +16,7 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-20T16:57:32+00:00",
+  "opgehaald": "2026-12-20T20:04:15+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 75.12,
@@ -24,9 +24,9 @@
   "verandering_per_week_kg": 0.19,
   "nog_af_tot_73_kg": 2.1,
   "vet_pct_7d": 16.27,
-  "kcal_7d": 2256.43,
-  "eiwit_7d_g": 163.57,
-  "eiwit_per_kg": 2.18,
+  "kcal_7d": 2383.43,
+  "eiwit_7d_g": 170.71,
+  "eiwit_per_kg": 2.27,
   "dagen_met_voeding_7d": 7,
   "dagen_met_gewicht_7d": 4,
   "slaap_7d_uur": 8.58,
@@ -34,7 +34,7 @@
   "nachten_onder_6u_7d": 0,
   "verbrand_7d_kcal": 2467.86,
   "stappen_7d": 3555.43,
-  "energiebalans_7d_kcal": -211.43
+  "energiebalans_7d_kcal": -84.43
  },
  "stand": {
   "dip": {
