@@ -1,12 +1,12 @@
 {
- "gegenereerd_op": "2026-12-20T23:46:46+00:00",
- "vandaag": "2026-12-20",
- "weekdag": 6,
- "dagthema": null,
- "kernlift_vandaag": null,
+ "gegenereerd_op": "2026-12-21T13:01:32+00:00",
+ "vandaag": "2026-12-21",
+ "weekdag": 0,
+ "dagthema": "Dip zwaar",
+ "kernlift_vandaag": "dip",
  "positie": {
-  "week": 15,
-  "cyclusweek": 3,
+  "week": 16,
+  "cyclusweek": 4,
   "blok": 2,
   "voor_start": false,
   "deload": false,
@@ -16,29 +16,29 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-20T23:46:33+00:00",
+  "opgehaald": "2026-12-21T13:01:17+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 75.12,
-  "gewicht_vorige_7d_kg": 74.93,
-  "verandering_per_week_kg": 0.19,
+  "gewicht_vorige_7d_kg": 74.96,
+  "verandering_per_week_kg": 0.16,
   "nog_af_tot_73_kg": 2.1,
   "vet_pct_7d": 16.27,
-  "kcal_7d": 2427.71,
-  "eiwit_7d_g": 173.86,
-  "eiwit_per_kg": 2.31,
-  "dagen_met_voeding_7d": 7,
+  "kcal_7d": 2502.5,
+  "eiwit_7d_g": 176.67,
+  "eiwit_per_kg": 2.35,
+  "dagen_met_voeding_7d": 6,
   "dagen_met_gewicht_7d": 4,
-  "slaap_7d_uur": 8.58,
-  "kortste_nacht_7d_uur": 7.7,
+  "slaap_7d_uur": 8.68,
+  "kortste_nacht_7d_uur": 8.32,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2467.86,
-  "stappen_7d": 3555.43,
-  "energiebalans_7d_kcal": -40.14
+  "verbrand_7d_kcal": 2528.43,
+  "stappen_7d": 3849.43,
+  "energiebalans_7d_kcal": 25.5
  },
  "stand": {
   "dip": {
-   "e1rm": 66.0,
+   "e1rm": 65.9,
    "e1rm_onderbouwing": [
     {
      "datum": "2026-12-15",
@@ -46,13 +46,13 @@
      "e1rm": 67.9
     },
     {
-     "datum": "2026-11-08",
-     "set": "30 kg x 6 @ RPE 6",
-     "e1rm": 64.1
+     "datum": "2026-12-08",
+     "set": "37.5 kg x 3 @ RPE 6",
+     "e1rm": 63.9
     }
    ],
    "bron": "hevy",
-   "target_nu": 68.8,
+   "target_nu": 70.0,
    "aantal_werksets_totaal": 171,
    "laatste_sessie": "2026-12-19",
    "laatste_sets": [
@@ -135,7 +135,7 @@
    }
   },
   "pullup": {
-   "e1rm": 71.8,
+   "e1rm": 71.4,
    "e1rm_onderbouwing": [
     {
      "datum": "2026-12-19",
@@ -143,13 +143,13 @@
      "e1rm": 73.1
     },
     {
-     "datum": "2026-11-08",
-     "set": "40 kg x 5 @ RPE 7",
-     "e1rm": 70.6
+     "datum": "2026-11-15",
+     "set": "35 kg x 5 @ RPE 6",
+     "e1rm": 69.8
     }
    ],
    "bron": "hevy",
-   "target_nu": 66.2,
+   "target_nu": 66.7,
    "aantal_werksets_totaal": 140,
    "laatste_sessie": "2026-12-19",
    "laatste_sets": [
@@ -246,7 +246,7 @@
     }
    ],
    "bron": "hevy",
-   "target_nu": 123.8,
+   "target_nu": 125.0,
    "aantal_werksets_totaal": 170,
    "laatste_sessie": "2026-12-19",
    "laatste_sets": [
@@ -343,7 +343,7 @@
     }
    ],
    "bron": "hevy",
-   "target_nu": 2.5,
+   "target_nu": 3.3,
    "aantal_werksets_totaal": 49,
    "laatste_sessie": "2026-12-17",
    "laatste_sets": [
@@ -526,37 +526,37 @@
  "voorschrift_deze_week": {
   "dip": {
    "sets": 4,
-   "reps": 3,
-   "percentage": 83.0,
-   "kg": 45.0,
+   "reps": 2,
+   "percentage": 86.0,
+   "kg": 47.5,
    "rpe_plafond": 8,
    "correctiefactor": 1.0506,
-   "kg_volgens_plan": 42.5,
+   "kg_volgens_plan": 45.0,
    "afwijking_kg": 2.5,
    "bijgesteld_omdat": null,
    "sessie_gemist": false
   },
   "pullup": {
    "sets": 4,
-   "reps": 3,
-   "percentage": 83.0,
-   "kg": 45.0,
+   "reps": 2,
+   "percentage": 86.0,
+   "kg": 47.5,
    "rpe_plafond": 8,
    "correctiefactor": 0.95,
-   "kg_volgens_plan": 47.5,
+   "kg_volgens_plan": 50.0,
    "afwijking_kg": -2.5,
    "bijgesteld_omdat": null,
    "sessie_gemist": false
   },
   "squat": {
    "sets": 4,
-   "reps": 3,
-   "percentage": 83.0,
-   "kg": 85.0,
+   "reps": 2,
+   "percentage": 86.0,
+   "kg": 90.0,
    "rpe_plafond": 8,
    "correctiefactor": 0.95,
-   "kg_volgens_plan": 90.0,
-   "afwijking_kg": -5.0,
+   "kg_volgens_plan": 92.5,
+   "afwijking_kg": -2.5,
    "bijgesteld_omdat": null,
    "sessie_gemist": false
   }
@@ -648,6 +648,6 @@
   "kernsets_rpe_volgens_voorschrift": 0,
   "kernsets_tot_falen": 0
  },
- "totaal_nu": 253.9,
+ "totaal_nu": 253.4,
  "totaal_doel": 367
 }

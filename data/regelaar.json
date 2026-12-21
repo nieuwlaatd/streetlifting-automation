@@ -2,10 +2,10 @@
  "dip": {
   "factor": 1.0506,
   "laatste_voorschrift": {
-   "datum": "2026-12-20",
+   "datum": "2026-12-21",
    "sets": 4,
-   "reps": 3,
-   "kg": 45.0
+   "reps": 2,
+   "kg": 47.5
   },
   "log": [
    {
@@ -174,10 +174,10 @@
  "pullup": {
   "factor": 0.95,
   "laatste_voorschrift": {
-   "datum": "2026-12-20",
+   "datum": "2026-12-21",
    "sets": 4,
-   "reps": 3,
-   "kg": 45.0
+   "reps": 2,
+   "kg": 47.5
   },
   "log": [
    {
@@ -346,10 +346,10 @@
  "squat": {
   "factor": 0.95,
   "laatste_voorschrift": {
-   "datum": "2026-12-20",
+   "datum": "2026-12-21",
    "sets": 4,
-   "reps": 3,
-   "kg": 85.0
+   "reps": 2,
+   "kg": 90.0
   },
   "log": [
    {
