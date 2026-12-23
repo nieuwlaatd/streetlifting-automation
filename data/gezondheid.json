@@ -2,26 +2,26 @@
  "status": "ok",
  "fouten_aanvulling": [],
  "rechten_ontbreken": [],
- "opgehaald": "2026-12-22T12:44:02+00:00",
+ "opgehaald": "2026-12-23T00:39:27+00:00",
  "bron": "Google Health API",
  "streefgewicht_kg": 73,
  "samenvatting": {
-  "gewicht_7d_kg": 75.31,
-  "gewicht_vorige_7d_kg": 74.94,
-  "verandering_per_week_kg": 0.37,
-  "nog_af_tot_73_kg": 2.3,
-  "vet_pct_7d": 16.4,
-  "kcal_7d": 2592.17,
-  "eiwit_7d_g": 174.67,
-  "eiwit_per_kg": 2.32,
+  "gewicht_7d_kg": 75.42,
+  "gewicht_vorige_7d_kg": 74.9,
+  "verandering_per_week_kg": 0.52,
+  "nog_af_tot_73_kg": 2.4,
+  "vet_pct_7d": 16.47,
+  "kcal_7d": 2447.67,
+  "eiwit_7d_g": 165.33,
+  "eiwit_per_kg": 2.19,
   "dagen_met_voeding_7d": 6,
-  "dagen_met_gewicht_7d": 4,
-  "slaap_7d_uur": 8.88,
+  "dagen_met_gewicht_7d": 3,
+  "slaap_7d_uur": 8.94,
   "kortste_nacht_7d_uur": 8.32,
   "nachten_onder_6u_7d": 0,
-  "verbrand_7d_kcal": 2644.43,
-  "stappen_7d": 4717.86,
-  "energiebalans_7d_kcal": -4.83
+  "verbrand_7d_kcal": 2677.0,
+  "stappen_7d": 4854.71,
+  "energiebalans_7d_kcal": -232.83
  },
  "_veldnamen": {
   "weight": {
@@ -1104,16 +1104,16 @@
   },
   {
    "datum": "2026-11-10",
-   "gewicht_kg": 75.25,
-   "vet_pct": 16.4,
+   "gewicht_kg": null,
+   "vet_pct": null,
    "kcal": 2813,
    "eiwit_g": 142,
    "koolhydraten_g": 316,
    "vet_g": 107,
    "voedingslogs": 1,
    "slaap_uur": 8.73,
-   "verbrand_kcal": 2109,
-   "stappen": 1684
+   "verbrand_kcal": null,
+   "stappen": null
   },
   {
    "datum": "2026-11-11",
@@ -1639,11 +1639,11 @@
    "datum": "2026-12-21",
    "gewicht_kg": null,
    "vet_pct": null,
-   "kcal": null,
-   "eiwit_g": null,
-   "koolhydraten_g": null,
-   "vet_g": null,
-   "voedingslogs": 0,
+   "kcal": 1584,
+   "eiwit_g": 92,
+   "koolhydraten_g": 213,
+   "vet_g": 38,
+   "voedingslogs": 1,
    "slaap_uur": 8.32,
    "verbrand_kcal": 2929,
    "stappen": 8036
@@ -1658,8 +1658,8 @@
    "vet_g": null,
    "voedingslogs": 0,
    "slaap_uur": 10.05,
-   "verbrand_kcal": null,
-   "stappen": null
+   "verbrand_kcal": 2656,
+   "stappen": 4501
   }
  ]
 }

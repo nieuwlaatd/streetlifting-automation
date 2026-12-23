@@ -1,6 +1,13 @@
 {
  "lichaamsmetingen": [
   {
+   "id": 84853035,
+   "weight_kg": 75.44999694824219,
+   "fat_percent": 16.49,
+   "date": "2026-12-22",
+   "created_at": "2026-12-22T14:13:23.351Z"
+  },
+  {
    "id": 84368412,
    "weight_kg": 75.5999984741211,
    "fat_percent": 16.59,
@@ -62,16 +69,268 @@
    "fat_percent": 16.1,
    "date": "2026-12-07",
    "created_at": "2026-12-07T23:07:32.783Z"
-  },
-  {
-   "id": 82340826,
-   "weight_kg": 74.80000305175781,
-   "fat_percent": 16.1,
-   "date": "2026-12-06",
-   "created_at": "2026-12-06T14:40:53.851Z"
   }
  ],
  "workouts": [
+  {
+   "id": "0bbfc4a4-4b48-4efd-b987-ebba0ec527ae",
+   "title": "SL 1 · Di wk5 — Primaire Dip + Secundaire Pull-Up + Squat",
+   "routine_id": "7efd22ce-6d43-48f5-bc6b-3e0b21d5c9ea",
+   "description": "Deze ging taai. Laat van mijn pols door bowlen. Dip vorm was weg bij hoog gewicht",
+   "start_time": "2026-12-22T14:13:29+00:00",
+   "end_time": "2026-12-22T16:30:45+00:00",
+   "updated_at": "2026-12-22T16:31:26.284Z",
+   "created_at": "2026-12-22T16:31:26.284Z",
+   "media": [],
+   "exercises": [
+    {
+     "index": 0,
+     "title": "Chest Dip (Weighted)",
+     "notes": "50 lukte niet voor 1 rep",
+     "pinned_notes": [
+      {
+       "id": "beca2686-1efc-432f-8c98-5f3e1fb31132",
+       "content": "50 lukte niet voor 1 rep",
+       "created_at": "2026-12-22T14:30:22.153Z"
+      }
+     ],
+     "exercise_template_id": "29472BE1",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "warmup",
+       "weight_kg": 20,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "warmup",
+       "weight_kg": 30,
+       "reps": 2,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": 40,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 8,
+       "custom_metric": null
+      },
+      {
+       "index": 3,
+       "type": "normal",
+       "weight_kg": 45,
+       "reps": 2,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      },
+      {
+       "index": 4,
+       "type": "normal",
+       "weight_kg": 45,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 10,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 1,
+     "title": "Chest Dip (Weighted)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "29472BE1",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 30,
+       "reps": 5,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 30,
+       "reps": 5,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "title": "Chin Up (Weighted)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "023943F1",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 35,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 40,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": 40,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7.5,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "title": "Squat (Barbell)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "D04AC939",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 80,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "title": "Pause Squat (Barbell)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "CE1054CE",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 5,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 5,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "title": "Single Arm Lateral Raise (Cable)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "DE68C825",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 7.5,
+       "reps": 16,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 7.5,
+       "reps": 16,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 8,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "title": "Skullcrusher (Barbell)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "875F585F",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 25,
+       "reps": 9,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 25,
+       "reps": 8,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "608dabeb-690c-49aa-9db8-afb2a61afcba",
    "title": "SL 4 · Zo wk4 — Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat",
