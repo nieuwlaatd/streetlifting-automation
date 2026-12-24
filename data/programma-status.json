@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2026-12-24T00:40:19+00:00",
+ "gegenereerd_op": "2026-12-24T12:30:44+00:00",
  "vandaag": "2026-12-24",
  "weekdag": 3,
  "dagthema": "Squat zwaar",
@@ -12,24 +12,24 @@
   "deload": false,
   "startdatum": "2026-09-07"
  },
- "lichaamsgewicht": 75.42,
+ "lichaamsgewicht": 75.47,
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2026-12-24T00:40:06+00:00",
+  "opgehaald": "2026-12-24T12:30:31+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
-  "gewicht_7d_kg": 75.42,
+  "gewicht_7d_kg": 75.47,
   "gewicht_vorige_7d_kg": 74.87,
-  "verandering_per_week_kg": 0.55,
-  "nog_af_tot_73_kg": 2.4,
-  "vet_pct_7d": 16.47,
-  "kcal_7d": 2598.33,
+  "verandering_per_week_kg": 0.6,
+  "nog_af_tot_73_kg": 2.5,
+  "vet_pct_7d": 16.5,
+  "kcal_7d": 2227.14,
   "eiwit_7d_g": 176.5,
   "eiwit_per_kg": 2.34,
-  "dagen_met_voeding_7d": 6,
-  "dagen_met_gewicht_7d": 3,
-  "slaap_7d_uur": 8.74,
+  "dagen_met_voeding_7d": 7,
+  "dagen_met_gewicht_7d": 4,
+  "slaap_7d_uur": 8.72,
   "kortste_nacht_7d_uur": 7.97,
   "nachten_onder_6u_7d": 0,
   "verbrand_7d_kcal": 2790.71,
@@ -168,7 +168,7 @@
      "reps": 4,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 20.0,
+     "e1rm": 20.1,
      "variant": null
     },
     {
@@ -177,7 +177,7 @@
      "reps": 4,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 20.0,
+     "e1rm": 20.1,
      "variant": null
     },
     {
@@ -186,7 +186,7 @@
      "reps": 4,
      "rpe": 6,
      "type": "normal",
-     "e1rm": 20.0,
+     "e1rm": 20.1,
      "variant": null
     },
     {
@@ -431,7 +431,7 @@
     {
      "datum": "2026-11-17",
      "set": "45 kg x 4 @ RPE 7",
-     "e1rm": 73.2
+     "e1rm": 73.3
     },
     {
      "datum": "2026-12-08",
@@ -567,7 +567,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-23",
+    "datum": "2026-12-24",
     "sets": 4,
     "reps": 2,
     "kg": 45.0
@@ -579,7 +579,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-23",
+    "datum": "2026-12-24",
     "sets": 4,
     "reps": 2,
     "kg": 47.5
@@ -591,7 +591,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-23",
+    "datum": "2026-12-24",
     "sets": 4,
     "reps": 2,
     "kg": 90.0
