@@ -2,7 +2,7 @@
  "dip": {
   "factor": 0.9981,
   "laatste_voorschrift": {
-   "datum": "2026-12-24",
+   "datum": "2026-12-25",
    "sets": 4,
    "reps": 2,
    "kg": 45.0
@@ -174,7 +174,7 @@
  "pullup": {
   "factor": 0.95,
   "laatste_voorschrift": {
-   "datum": "2026-12-24",
+   "datum": "2026-12-25",
    "sets": 4,
    "reps": 2,
    "kg": 47.5
@@ -344,22 +344,14 @@
   "laatste_beoordeelde_sessie": "2026-12-19"
  },
  "squat": {
-  "factor": 0.95,
+  "factor": 0.9025,
   "laatste_voorschrift": {
-   "datum": "2026-12-24",
+   "datum": "2026-12-25",
    "sets": 4,
    "reps": 2,
-   "kg": 90.0
+   "kg": 87.5
   },
   "log": [
-   {
-    "datum": "2026-11-01",
-    "oordeel": "goed",
-    "reden": "binnen het plafond, beste set rekent uit op e1RM 82.3",
-    "nieuwe_factor": 0.95,
-    "kg": 77.5,
-    "kg_volgens_plan": 82.5
-   },
    {
     "datum": "2026-11-04",
     "oordeel": "goed",
@@ -511,9 +503,17 @@
     "nieuwe_factor": 0.95,
     "kg": 90.0,
     "kg_volgens_plan": 92.5
+   },
+   {
+    "datum": "2026-12-25",
+    "oordeel": "te_zwaar",
+    "reden": "RPE 9.5 gelogd, boven het plafond",
+    "nieuwe_factor": 0.9025,
+    "kg": 87.5,
+    "kg_volgens_plan": 95.0
    }
   ],
-  "laatste_beoordeelde_sessie": "2026-12-22"
+  "laatste_beoordeelde_sessie": "2026-12-24"
  },
  "versie": 2
 }
