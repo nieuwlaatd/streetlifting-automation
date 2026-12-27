@@ -9,14 +9,6 @@
   },
   "log": [
    {
-    "datum": "2026-11-01",
-    "oordeel": "goed",
-    "reden": "binnen het plafond, beste set rekent uit op e1RM 50.2",
-    "nieuwe_factor": 1.0506,
-    "kg": 27.5,
-    "kg_volgens_plan": 27.5
-   },
-   {
     "datum": "2026-11-04",
     "oordeel": "goed",
     "reden": "binnen het plafond, beste set rekent uit op e1RM 60.5",
@@ -167,9 +159,17 @@
     "nieuwe_factor": 0.9981,
     "kg": 45.0,
     "kg_volgens_plan": 45.0
+   },
+   {
+    "datum": "2026-12-27",
+    "oordeel": "goed",
+    "reden": "binnen het plafond, beste set rekent uit op e1RM 53",
+    "nieuwe_factor": 0.9981,
+    "kg": 45.0,
+    "kg_volgens_plan": 45.0
    }
   ],
-  "laatste_beoordeelde_sessie": "2026-12-22"
+  "laatste_beoordeelde_sessie": "2026-12-27"
  },
  "pullup": {
   "factor": 0.95,
@@ -180,14 +180,6 @@
    "kg": 47.5
   },
   "log": [
-   {
-    "datum": "2026-10-18",
-    "oordeel": "goed",
-    "reden": "binnen het plafond, beste set rekent uit op e1RM 55.8",
-    "nieuwe_factor": 0.95,
-    "kg": 12.5,
-    "kg_volgens_plan": 15.0
-   },
    {
     "datum": "2026-10-20",
     "oordeel": "goed",
@@ -339,9 +331,17 @@
     "nieuwe_factor": 0.95,
     "kg": 45.0,
     "kg_volgens_plan": 47.5
+   },
+   {
+    "datum": "2026-12-27",
+    "oordeel": "goed",
+    "reden": "binnen het plafond, beste set rekent uit op e1RM 67.6",
+    "nieuwe_factor": 0.95,
+    "kg": 47.5,
+    "kg_volgens_plan": 50.0
    }
   ],
-  "laatste_beoordeelde_sessie": "2026-12-19"
+  "laatste_beoordeelde_sessie": "2026-12-27"
  },
  "squat": {
   "factor": 0.9025,
@@ -352,14 +352,6 @@
    "kg": 87.5
   },
   "log": [
-   {
-    "datum": "2026-11-04",
-    "oordeel": "goed",
-    "reden": "binnen het plafond, beste set rekent uit op e1RM 95.2",
-    "nieuwe_factor": 0.95,
-    "kg": 80.0,
-    "kg_volgens_plan": 82.5
-   },
    {
     "datum": "2026-11-06",
     "oordeel": "goed",
@@ -511,9 +503,17 @@
     "nieuwe_factor": 0.9025,
     "kg": 87.5,
     "kg_volgens_plan": 95.0
+   },
+   {
+    "datum": "2026-12-27",
+    "oordeel": "goed",
+    "reden": "binnen het plafond, beste set rekent uit op e1RM 75.9",
+    "nieuwe_factor": 0.9025,
+    "kg": 87.5,
+    "kg_volgens_plan": 95.0
    }
   ],
-  "laatste_beoordeelde_sessie": "2026-12-24"
+  "laatste_beoordeelde_sessie": "2026-12-27"
  },
  "versie": 2
 }
