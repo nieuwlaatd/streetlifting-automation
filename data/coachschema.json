@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-28T14:22:08+00:00",
+ "opgehaald": "2026-12-29T03:10:13+00:00",
  "bron": "https://docs.google.com/spreadsheets/d/1QGxPFQB17u9zDPNXMl74pcVUERlX2g7RwZBRk-Trpfo/export?format=xlsx",
  "blokken": [
   {
@@ -6061,6 +6061,355 @@
       },
       {
        "rij": 50,
+       "naam": "Side Plank Leg Raised",
+       "sets": "2",
+       "reps": "30 sec",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blok": "Blok 1.3",
+   "week": 1,
+   "kolom": 1,
+   "dagen": [
+    {
+     "dag": "dinsdag",
+     "weekdag": 1,
+     "datum_label": "December 29",
+     "datum": "2026-12-29",
+     "thema": "Primaire Dip + Secundaire Pull-Up + Squat",
+     "tabblad": "Blok 1.3",
+     "kolom": 1,
+     "week": 1,
+     "kop_rij": 8,
+     "oefeningen": [
+      {
+       "rij": 10,
+       "naam": "Competition Dip",
+       "sets": "2",
+       "reps": "3",
+       "rpe_load": "5/20-25",
+       "rpe": "5",
+       "kg": "20-25",
+       "opmerking": ""
+      },
+      {
+       "rij": 11,
+       "naam": "Competition Dip",
+       "sets": "3",
+       "reps": "5",
+       "rpe_load": "5/12,5-17,5",
+       "rpe": "5",
+       "kg": "12,5-17,5",
+       "opmerking": ""
+      },
+      {
+       "rij": 12,
+       "naam": "Competition Chin-up",
+       "sets": "3",
+       "reps": "4",
+       "rpe_load": "30>32,5>35",
+       "rpe": "",
+       "kg": "30>32,5>35",
+       "opmerking": ""
+      },
+      {
+       "rij": 13,
+       "naam": "3-1-0 Tempo Squat",
+       "sets": "1",
+       "reps": "3",
+       "rpe_load": "6/70-75",
+       "rpe": "6",
+       "kg": "70-75",
+       "opmerking": ""
+      },
+      {
+       "rij": 14,
+       "naam": "Paused Squat",
+       "sets": "2",
+       "reps": "5",
+       "rpe_load": "5/65-70",
+       "rpe": "5",
+       "kg": "65-70",
+       "opmerking": ""
+      },
+      {
+       "rij": 15,
+       "naam": "Cable Side Raise",
+       "sets": "2",
+       "reps": "10-15",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 16,
+       "naam": "Plate Loaded Knee Raise",
+       "sets": "3",
+       "reps": "6-12",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 17,
+       "naam": "Skull Crusher",
+       "sets": "2",
+       "reps": "6-12",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      }
+     ]
+    },
+    {
+     "dag": "donderdag",
+     "weekdag": 3,
+     "datum_label": "December 31",
+     "datum": "2026-12-31",
+     "thema": "Primaire Squat + Muscle Up",
+     "tabblad": "Blok 1.3",
+     "kolom": 1,
+     "week": 1,
+     "kop_rij": 19,
+     "oefeningen": [
+      {
+       "rij": 21,
+       "naam": "Competition Squat",
+       "sets": "3",
+       "reps": "3",
+       "rpe_load": "70->75->80",
+       "rpe": "",
+       "kg": "70->75->80",
+       "opmerking": ""
+      },
+      {
+       "rij": 22,
+       "naam": "Competition Squat",
+       "sets": "2",
+       "reps": "7",
+       "rpe_load": "6/60-65",
+       "rpe": "6",
+       "kg": "60-65",
+       "opmerking": ""
+      },
+      {
+       "rij": 23,
+       "naam": "Band Assisted Weighted Muscle-Up",
+       "sets": "5",
+       "reps": "3",
+       "rpe_load": "5",
+       "rpe": "5",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 24,
+       "naam": "Leg Extension",
+       "sets": "3",
+       "reps": "8-15",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 25,
+       "naam": "Cable row",
+       "sets": "2",
+       "reps": "6-12",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 26,
+       "naam": "Spider Curl",
+       "sets": "2",
+       "reps": "6-12",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      }
+     ]
+    },
+    {
+     "dag": "vrijdag",
+     "weekdag": 4,
+     "datum_label": "Januari 01",
+     "datum": "2027-01-01",
+     "thema": "Tertiaire Dip + Pull-Up",
+     "tabblad": "Blok 1.3",
+     "kolom": 1,
+     "week": 1,
+     "kop_rij": 28,
+     "oefeningen": [
+      {
+       "rij": 30,
+       "naam": "3s Tempo Pull-Up",
+       "sets": "3",
+       "reps": "4",
+       "rpe_load": "5/BW",
+       "rpe": "5",
+       "kg": "BW",
+       "opmerking": ""
+      },
+      {
+       "rij": 31,
+       "naam": "2s Paused Dip",
+       "sets": "3",
+       "reps": "3",
+       "rpe_load": "5/20-25",
+       "rpe": "5",
+       "kg": "20-25",
+       "opmerking": ""
+      },
+      {
+       "rij": 32,
+       "naam": "Cable Fly",
+       "sets": "2",
+       "reps": "8-15",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 33,
+       "naam": "Cable Knee Tuck",
+       "sets": "3",
+       "reps": "10-15",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 34,
+       "naam": "Ab Roll Out",
+       "sets": "3",
+       "reps": "x",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      }
+     ]
+    },
+    {
+     "dag": "zondag",
+     "weekdag": 6,
+     "datum_label": "Januari 03",
+     "datum": "2027-01-03",
+     "thema": "Primaire Pull-Up + Secundaire Muscle-Up + Dip + Tertiaire Squat",
+     "tabblad": "Blok 1.3",
+     "kolom": 1,
+     "week": 1,
+     "kop_rij": 36,
+     "oefeningen": [
+      {
+       "rij": 38,
+       "naam": "Competition Pull-Up",
+       "sets": "1",
+       "reps": "2",
+       "rpe_load": "5/25-30",
+       "rpe": "5",
+       "kg": "25-30",
+       "opmerking": ""
+      },
+      {
+       "rij": 39,
+       "naam": "Competition Pull-Up",
+       "sets": "3",
+       "reps": "4",
+       "rpe_load": "5/17,5-22,5",
+       "rpe": "5",
+       "kg": "17,5-22,5",
+       "opmerking": ""
+      },
+      {
+       "rij": 40,
+       "naam": "Diagonal Weighted Pull-up",
+       "sets": "2",
+       "reps": "6",
+       "rpe_load": "5",
+       "rpe": "5",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 41,
+       "naam": "3-1-0 Tempo Dip",
+       "sets": "1",
+       "reps": "3",
+       "rpe_load": "5/15-20",
+       "rpe": "5",
+       "kg": "15-20",
+       "opmerking": ""
+      },
+      {
+       "rij": 42,
+       "naam": "Competition Dip",
+       "sets": "2",
+       "reps": "6",
+       "rpe_load": "5/10-15",
+       "rpe": "5",
+       "kg": "10-15",
+       "opmerking": ""
+      },
+      {
+       "rij": 43,
+       "naam": "2s Paused Squat",
+       "sets": "3",
+       "reps": "4",
+       "rpe_load": "5/60-65",
+       "rpe": "5",
+       "kg": "60-65",
+       "opmerking": ""
+      },
+      {
+       "rij": 44,
+       "naam": "Leg Curl",
+       "sets": "2",
+       "reps": "8-15",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 45,
+       "naam": "Wide Grip Row",
+       "sets": "2",
+       "reps": "6-12",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 46,
+       "naam": "Tricep Extension",
+       "sets": "2",
+       "reps": "8-15",
+       "rpe_load": "",
+       "rpe": "",
+       "kg": "",
+       "opmerking": ""
+      },
+      {
+       "rij": 47,
        "naam": "Side Plank Leg Raised",
        "sets": "2",
        "reps": "30 sec",
