@@ -2,7 +2,7 @@
  "status": "ok",
  "fouten_aanvulling": [],
  "rechten_ontbreken": [],
- "opgehaald": "2026-12-30T01:28:30+00:00",
+ "opgehaald": "2026-12-30T12:52:27+00:00",
  "bron": "Google Health API",
  "streefgewicht_kg": 73,
  "samenvatting": {
@@ -11,17 +11,17 @@
   "verandering_per_week_kg": 0.17,
   "nog_af_tot_73_kg": 2.6,
   "vet_pct_7d": 16.57,
-  "kcal_7d": 2414.83,
-  "eiwit_7d_g": 163.83,
-  "eiwit_per_kg": 2.17,
-  "dagen_met_voeding_7d": 6,
+  "kcal_7d": 2245.14,
+  "eiwit_7d_g": 151.14,
+  "eiwit_per_kg": 2.0,
+  "dagen_met_voeding_7d": 7,
   "dagen_met_gewicht_7d": 4,
-  "slaap_7d_uur": 8.53,
+  "slaap_7d_uur": 8.33,
   "kortste_nacht_7d_uur": 6.5,
   "nachten_onder_6u_7d": 0,
   "verbrand_7d_kcal": 2626.43,
   "stappen_7d": 4653.71,
-  "energiebalans_7d_kcal": -106.5
+  "energiebalans_7d_kcal": -381.29
  },
  "_veldnamen": {
   "weight": {
@@ -1743,14 +1743,27 @@
    "datum": "2026-12-29",
    "gewicht_kg": null,
    "vet_pct": null,
+   "kcal": 1227,
+   "eiwit_g": 75,
+   "koolhydraten_g": 81,
+   "vet_g": 66,
+   "voedingslogs": 1,
+   "slaap_uur": 6.5,
+   "verbrand_kcal": 3257,
+   "stappen": 9058
+  },
+  {
+   "datum": "2026-12-30",
+   "gewicht_kg": null,
+   "vet_pct": null,
    "kcal": null,
    "eiwit_g": null,
    "koolhydraten_g": null,
    "vet_g": null,
    "voedingslogs": 0,
-   "slaap_uur": 6.5,
-   "verbrand_kcal": 3257,
-   "stappen": 9058
+   "slaap_uur": 7.13,
+   "verbrand_kcal": null,
+   "stappen": null
   }
  ]
 }
