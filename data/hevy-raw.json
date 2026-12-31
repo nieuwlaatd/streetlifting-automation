@@ -1,6 +1,13 @@
 {
  "lichaamsmetingen": [
   {
+   "id": 86211901,
+   "weight_kg": 74.94999694824219,
+   "fat_percent": 16.19,
+   "date": "2026-12-31",
+   "created_at": "2026-12-31T09:41:12.275Z"
+  },
+  {
    "id": 85537608,
    "weight_kg": 75.55000305175781,
    "fat_percent": 16.56,
@@ -62,16 +69,258 @@
    "fat_percent": 16.03,
    "date": "2026-12-15",
    "created_at": "2026-12-15T13:38:27.119Z"
-  },
-  {
-   "id": 83205915,
-   "weight_kg": 74.9000015258789,
-   "fat_percent": 16.16,
-   "date": "2026-12-11",
-   "created_at": "2026-12-11T13:22:07.462Z"
   }
  ],
  "workouts": [
+  {
+   "id": "02285105-e83f-483a-a0f4-fc16e3beee7b",
+   "title": "SL 2 · Do wk1 — Primaire Squat + Muscle Up",
+   "routine_id": "f1945136-113c-426a-841a-b0b094c00b9a",
+   "description": "",
+   "start_time": "2026-12-31T09:03:57+00:00",
+   "end_time": "2026-12-31T10:08:20+00:00",
+   "updated_at": "2026-12-31T10:08:29.584Z",
+   "created_at": "2026-12-31T10:08:29.584Z",
+   "media": [],
+   "exercises": [
+    {
+     "index": 0,
+     "title": "Squat (Barbell)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "D04AC939",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 70,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 75,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": 80,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 1,
+     "title": "Squat (Barbell)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "D04AC939",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 7,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 60,
+       "reps": 7,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "title": "Band Assisted Muscle-Up",
+     "notes": "Ik heb weer eerst de row gedaan omdat het squatrek bezet was, daardoor ging deze minder",
+     "pinned_notes": [
+      {
+       "id": "a85320e4-d2bd-4c06-b561-24317b5d3f5c",
+       "content": "Ik heb weer eerst de row gedaan omdat het squatrek bezet was, daardoor ging deze minder",
+       "created_at": "2026-12-31T09:37:54.302Z"
+      }
+     ],
+     "exercise_template_id": "f2734cb1-6a7a-4801-80c5-6d948b342c49",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 25,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 10,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": 10,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 8,
+       "custom_metric": null
+      },
+      {
+       "index": 3,
+       "type": "normal",
+       "weight_kg": 25,
+       "reps": 3,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 6,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "title": "Leg Extension (Machine)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "75A4F6C4",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 35,
+       "reps": 20,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 8,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 30,
+       "reps": 20,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": 62.5,
+       "reps": 11,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "title": "Seated Cable Row - Bar Grip",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "F1D60854",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "warmup",
+       "weight_kg": 70,
+       "reps": 4,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": null,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 80,
+       "reps": 8,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7,
+       "custom_metric": null
+      },
+      {
+       "index": 2,
+       "type": "normal",
+       "weight_kg": 80,
+       "reps": 8,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 7.5,
+       "custom_metric": null
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "title": "Spider Curl (Dumbbell)",
+     "notes": null,
+     "pinned_notes": [],
+     "exercise_template_id": "90427D4A",
+     "superset_id": null,
+     "sets": [
+      {
+       "index": 0,
+       "type": "normal",
+       "weight_kg": 44,
+       "reps": 9,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9,
+       "custom_metric": null
+      },
+      {
+       "index": 1,
+       "type": "normal",
+       "weight_kg": 44,
+       "reps": 8,
+       "distance_meters": null,
+       "duration_seconds": null,
+       "rpe": 9.5,
+       "custom_metric": null
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "d1e00d7b-1377-4a73-9e87-887407a51287",
    "title": "SL 1 · Di wk1 — Primaire Dip + Secundaire Pull-Up + Squat",
