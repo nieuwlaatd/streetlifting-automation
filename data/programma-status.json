@@ -1,5 +1,5 @@
 {
- "gegenereerd_op": "2027-01-01T01:31:57+00:00",
+ "gegenereerd_op": "2027-01-01T13:42:12+00:00",
  "vandaag": "2027-01-01",
  "weekdag": 4,
  "dagthema": "Volume + muscle-up",
@@ -16,7 +16,7 @@
  "lichaamsgewicht_bron": "google health, gemiddelde 7 dagen",
  "gezondheid": {
   "status": "ok",
-  "opgehaald": "2027-01-01T01:31:40+00:00",
+  "opgehaald": "2027-01-01T13:41:55+00:00",
   "fout": null,
   "streefgewicht_kg": 73,
   "gewicht_7d_kg": 75.45,
@@ -29,7 +29,7 @@
   "eiwit_per_kg": 2.07,
   "dagen_met_voeding_7d": 6,
   "dagen_met_gewicht_7d": 3,
-  "slaap_7d_uur": 8.09,
+  "slaap_7d_uur": 8.19,
   "kortste_nacht_7d_uur": 6.5,
   "nachten_onder_6u_7d": 0,
   "verbrand_7d_kcal": 2556.57,
@@ -567,7 +567,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-31",
+    "datum": "2027-01-01",
     "sets": 3,
     "reps": 2,
     "kg": 50.0
@@ -579,7 +579,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-31",
+    "datum": "2027-01-01",
     "sets": 3,
     "reps": 2,
     "kg": 52.5
@@ -591,7 +591,7 @@
    "oordeel_vorige_sessie": null,
    "reden": null,
    "vorig_voorschrift": {
-    "datum": "2026-12-31",
+    "datum": "2027-01-01",
     "sets": 3,
     "reps": 2,
     "kg": 90.0
